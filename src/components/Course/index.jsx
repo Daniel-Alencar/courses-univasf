@@ -18,11 +18,20 @@ const useStyles = makeStyles((theme, available, active) => {
             width: '95%',
             textAlign: 'left',
             fontSize: 12, 
+        },
+        workload: {
+            position: 'absolute',
+            right: 6,
+            bottom: 2,
+            fontSize: 10,
+            lineHeight: 1.2,
+            opacity: 0.75,
+            pointerEvents: 'none',
         }
     });
 })
 
-const Course = forwardRef(({course, onChange, disable, status, onLegend}, ref) => {
+const Course = forwardRef(({course, onChange, disable, status, onLegend, showWorkload, onInfo}, ref) => {
     
         
     const [active, setActive] = useState(status);
@@ -47,11 +56,20 @@ const Course = forwardRef(({course, onChange, disable, status, onLegend}, ref) =
 
     const classes = useStyles(available, active);  
 
+    // botão direito (ou toque longo no celular) abre as informações da disciplina
+    const handleContextMenu = (event) => {
+        if (!onInfo) return;
+        event.preventDefault();
+        onInfo(course);
+    }
+
     return (
         <Button 
             className={classes.course}
             color={active? 'primary' : 'secondary' }
             onClick={() => handleToState()}
+            onContextMenu={handleContextMenu}
+            title={onInfo ? 'Botão direito: informações da disciplina' : undefined}
             variant={available? 'contained' : 'outlined' }
         >
             <Typography 
@@ -62,6 +80,9 @@ const Course = forwardRef(({course, onChange, disable, status, onLegend}, ref) =
             >
                 {course.name} 
             </Typography>          
+            {showWorkload && (
+                <span className={classes.workload}>{course.workload}h</span>
+            )}
         </Button>
     )
 });

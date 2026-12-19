@@ -5,6 +5,7 @@
         [
             {
                 "name": "Geometria analítica", 
+                "sigla": "GA",
                 "workload": 60, 
                 "period": 0,
                 "id": 0,
@@ -22,6 +23,7 @@
             },
             {
                 "name": "Cálculo I", 
+                "sigla": "CDI-I",
                 "workload": 60, 
                 "period": 0,
                 "id": 1,
@@ -43,6 +45,7 @@
             },
             {
                 "name": "Comunicação e Expressão", 
+                "sigla": "CEXP",
                 "workload": 30, 
                 "period": 0,
                 "id": 2,
@@ -56,6 +59,7 @@
             },
             {
                 "name": "Alg. e Prog. pra comp", 
+                "sigla": "APC",
                 "workload": 90, 
                 "period": 0,
                 "id": 3,
@@ -85,6 +89,7 @@
             }, 
             {
                 "name": "Introdução a Engenharia da computação", 
+                "sigla": "IEC",
                 "workload": 30, 
                 "period": 0,
                 "id": 4,
@@ -102,6 +107,7 @@
             }, 
             {
                 "name": "Matemática discreta", 
+                "sigla": "MD",
                 "workload": 60, 
                 "period": 0,
                 "id": 5,
@@ -121,6 +127,7 @@
         [
             {
                 "name": "Álgebra linear", 
+                "sigla": "AL",
                 "workload": 60, 
                 "period": 1,
                 "id": 0,
@@ -139,6 +146,7 @@
             },
             {
                 "name": "Cálculo II", 
+                "sigla": "CDI-II",
                 "workload": 60, 
                 "period": 1,
                 "id": 1,
@@ -161,6 +169,7 @@
             },
             {
                 "name": "Física Teórica I", 
+                "sigla": "FT-I",
                 "workload": 60, 
                 "period": 1,
                 "id": 2,
@@ -178,6 +187,7 @@
             },
             {
                 "name": "Algoritmos e Estrutura de Dados I", 
+                "sigla": "AED",
                 "workload": 60, 
                 "period": 1,
                 "id": 3,
@@ -208,6 +218,7 @@
             },
             {
                 "name": "Eletrônica digital", 
+                "sigla": "ED",
                 "workload": 60,
                 "period": 1,
                 "id": 4,
@@ -230,6 +241,7 @@
             }, 
             {
                 "name": "Lab. Eletrônica digital", 
+                "sigla": "LED",
                 "workload": 30, 
                 "period": 1,
                 "id": 5,
@@ -245,6 +257,7 @@
         [
             {
                 "name": "Lógica para Computação",
+                "sigla": "LC",
                 "workload": 60,
                 "period": 2,
                 "id": 0,
@@ -263,6 +276,7 @@
             },
             {
                 "name": "Física experimental A", 
+                "sigla": "FE-A",
                 "workload": 60, 
                 "period": 2,
                 "id": 1,
@@ -276,6 +290,7 @@
             },
             {
                 "name": "Física Teórica II", 
+                "sigla": "FT-II",
                 "workload": 60, 
                 "period": 2,
                 "id": 2,
@@ -294,6 +309,7 @@
             },
             {
                 "name": "Circuitos elétricos I", 
+                "sigla": "CE",
                 "workload": 60, 
                 "period": 2,
                 "id": 3,
@@ -307,6 +323,7 @@
             },
             {
                 "name": "Lab. Circuitos elétricos I", 
+                "sigla": "LCE",
                 "workload": 30, 
                 "period": 2,
                 "id": 4,
@@ -320,6 +337,7 @@
             },
             {
                 "name": "Organização e Arquitetura de computadores", 
+                "sigla": "OAC",
                 "workload": 60, 
                 "period": 2,
                 "id": 5,
@@ -362,6 +380,7 @@
             },
             {
                 "name": "Lab. de Organização e Arquitetura de Computadores", 
+                "sigla": "LOAC",
                 "workload": 30,
                 "period": 2,
                 "id": 6,
@@ -377,6 +396,7 @@
         [
             {
                 "name": "Cálculo numérico", 
+                "sigla": "CN",
                 "workload": 60,
                 "period": 3,
                 "id": 0,
@@ -403,6 +423,7 @@
             },
             {
                 "name": "Cálculo IV", 
+                "sigla": "CDI-IV",
                 "workload": 60,
                 "period": 3,
                 "id": 1,
@@ -421,6 +442,7 @@
             },
             {
                 "name": "Física teórica III", 
+                "sigla": "FT-III",
                 "workload": 60,
                 "period": 3,
                 "id": 2,
@@ -434,6 +456,7 @@
             },
             {
                 "name": "Eletrônica analógica", 
+                "sigla": "EA",
                 "workload": 60,
                 "period": 3,
                 "id": 3,
@@ -452,6 +475,7 @@
             },
             {
                 "name": "Lab. Eletrônica analógica", 
+                "sigla": "LEA",
                 "workload": 30,
                 "period": 3,
                 "id": 4,
@@ -470,6 +494,7 @@
             },
             {
                 "name": "Prog. orientada a objetos", 
+                "sigla": "POO",
                 "workload": 60,
                 "period": 3,
                 "id": 5,
@@ -488,6 +513,7 @@
             },
             {
                 "name": "Estatística e prob. p/ comp.", 
+                "sigla": "EPC",
                 "workload": 60,
                 "period": 3,
                 "id": 6,
@@ -508,6 +534,7 @@
         [
             {
                 "name": "Sistemas operacionais", 
+                "sigla": "SO",
                 "workload": 60,
                 "period": 4,
                 "id": 0,
@@ -530,6 +557,7 @@
             },
             {
                 "name": "Redes de computadores", 
+                "sigla": "RC",
                 "workload": 60,
                 "period": 4,
                 "id": 1,
@@ -552,6 +580,7 @@
             },
             {
                 "name": "Lab de redes de computadores",
+                "sigla": "LRC",
                 "workload": 30,
                 "period": 4,
                 "id": 2,
@@ -570,6 +599,7 @@
             },
             {
                 "name": "Sistemas Microcontrolados",
+                "sigla": "SM",
                 "workload": 60,
                 "period": 4,
                 "id": 3,
@@ -600,6 +630,7 @@
             },
             {
                 "name": "Análise de sinais e sistemas",
+                "sigla": "ASS",
                 "workload": 60,
                 "period": 4,
                 "id": 4,
@@ -622,6 +653,7 @@
             },
             {
                 "name": "Banco de dados I",
+                "sigla": "BD-I",
                 "workload": 60,
                 "period": 4,
                 "id": 5,
@@ -635,6 +667,7 @@
             },
             {
                 "name": "Engenharia de Software I",
+                "sigla": "ES-I",
                 "workload": 60,
                 "period": 4,
                 "id": 6,
@@ -659,6 +692,7 @@
         [
             {
                 "name": "Sistemas distribuidos", 
+                "sigla": "SD-I",
                 "workload": 60, 
                 "period": 5,
                 "id": 0,
@@ -681,6 +715,7 @@
             },
             {
                 "name": "Instrumentação eletrônica", 
+                "sigla": "IE",
                 "workload": 60, 
                 "period": 5,
                 "id": 1,
@@ -694,6 +729,7 @@
             },
             {
                 "name": "Administração para engenharia",
+                "sigla": "AE",
                 "workload": 30,
                 "period": 5,
                 "id": 2,
@@ -702,6 +738,7 @@
             },
             {
                 "name": "Inteligência artificial",
+                "sigla": "IA",
                 "workload": 60,
                 "period": 5,
                 "id": 3,
@@ -719,6 +756,7 @@
             },
             {
                 "name": "Linguagens formais e autômatos", 
+                "sigla": "LFA",
                 "workload": 60, 
                 "period": 5,
                 "id": 4,
@@ -745,6 +783,7 @@
             },
             {
                 "name": "Banco de dados II", 
+                "sigla": "BD-II",
                 "workload": 30,
                 "period": 5,
                 "id": 5,
@@ -758,6 +797,7 @@
             },
             {
                 "name": "Engenharia de Software II", 
+                "sigla": "ES-II",
                 "workload": 60, 
                 "period": 5,
                 "id": 6,
@@ -773,6 +813,7 @@
         [
             {
                 "name": "Principios de telecomunicação", 
+                "sigla": "PT",
                 "workload": 60, 
                 "period": 6,
                 "id": 0,
@@ -786,6 +827,7 @@
             },
             {
                 "name": "Sistemas de Controle I", 
+                "sigla": "SC-I",
                 "workload": 60, 
                 "period": 6,
                 "id": 1,
@@ -804,6 +846,7 @@
             },
             {
                 "name": "Computação gráfica",
+                "sigla": "CG",
                 "workload": 60,
                 "period": 6,
                 "id": 2,
@@ -821,6 +864,7 @@
             },
             {
                 "name": "Meio ambiente e desenvolvimento sustentável",
+                "sigla": "MADS",
                 "workload": 30,
                 "period": 6,
                 "id": 3,
@@ -829,6 +873,7 @@
             },
             {
                 "name": "Compiladores", 
+                "sigla": "CO",
                 "workload": 60, 
                 "period": 6,
                 "id": 4,
@@ -846,6 +891,7 @@
             },
             {
                 "name": "Introdução a Engenharia Econômica", 
+                "sigla": "IEE",
                 "workload": 30,
                 "period": 6,
                 "id": 5,
@@ -864,6 +910,7 @@
         [
             {
                 "name": "Aspectos legais para computação", 
+                "sigla": "ALC",
                 "workload": 30,
                 "period": 7,
                 "id": 0,
@@ -872,6 +919,7 @@
             },
             {
                 "name": "Sistemas de controle II", 
+                "sigla": "SC-II",
                 "workload": 60,
                 "period": 7,
                 "id": 1,
@@ -898,6 +946,7 @@
             },
             {
                 "name": "Met. de pesq. científica", 
+                "sigla": "MP",
                 "workload": 30,
                 "period": 7,
                 "id": 3,
@@ -911,6 +960,7 @@
             },
             {
                 "name": "Modelagem e simulação", 
+                "sigla": "MSD",
                 "workload": 60,
                 "period": 7,
                 "id": 4,
@@ -941,6 +991,7 @@
             },
             {
                 "name": "Teoria da computação", 
+                "sigla": "TC",
                 "workload": 60,
                 "period": 7,
                 "id": 5,
@@ -964,6 +1015,7 @@
         [
             {
                 "name": "Empreendedorismo",
+                "sigla": "EMP",
                 "workload": 30,
                 "period": 8,
                 "id": 0,
@@ -1009,6 +1061,7 @@
             },
             {
                 "name": "Aval. e desempenho de sistemas", 
+                "sigla": "ADS",
                 "workload": 60, 
                 "period": 8,
                 "id": 5,

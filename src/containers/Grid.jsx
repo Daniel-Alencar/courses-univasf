@@ -6,6 +6,7 @@ import Button from '@material-ui/core/Button';
 import Paper from '@material-ui/core/Paper';
 import Typography  from '@material-ui/core/Typography';
 import Course from '../components/Course'; 
+import CourseInfo from '../components/CourseInfo';
 import Stack from '../classes/Stack';
 
 import useStyles from './styles';
@@ -21,6 +22,9 @@ export default function Grid({id, course, updateProgress, progress}) {
     const {components, semesters } = course; 
     const [availableCourses, setAvailableCourses] = useState(recoverAvailable(id, components, semesters)); 
     const [succeedCourses, setSucceedCourses] = useState(recoverSucceed(id, components, semesters)); 
+    // disciplina cujas informações estão abertas (botão direito no card)
+    const [infoSubject, setInfoSubject] = useState(null);
+    const showDetails = Boolean(course.showDetails);
     
 
 
@@ -162,10 +166,17 @@ export default function Grid({id, course, updateProgress, progress}) {
                             onChange={(state, course) => handleToChange(state, course)}
                             status={succeedCourses[course.period][course.id]}
                             ref={referece => references.current.set(course.name, referece)}
+                            showWorkload={showDetails}
+                            onInfo={showDetails ? setInfoSubject : undefined}
                         />
                     )} 
                 </div>
             )}
+            <CourseInfo
+                subject={infoSubject}
+                course={course}
+                onClose={() => setInfoSubject(null)}
+            />
         </div>
     )
 }

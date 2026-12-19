@@ -8,6 +8,7 @@ import producao from './json/producao.json';
 import artes_visuais from './json/artes_visuais.json';
 import ciencias_sociais from './json/ciencias_sociais.json';
 import computation1 from './json/computacao-novo-PPC.json';
+import ementarioComputacao from './json/computacao-novo-PPC-ementario.json';
 import medicina_veterinaria from './json/medicina_veterinaria.json';
 
 function countWorkTime(course) {
@@ -24,8 +25,14 @@ function countWorkTime(course) {
     return workTime;
 }
  
-function makeCourse(data, ppc) {
+// extras (opcionais):
+//   showDetails: mostra a carga horária nos cards e abre as informações da
+//                disciplina com o botão direito
+//   ementario:   dados do PPC por sigla da disciplina (objetivos, ementa, bibliografia...)
+//   source:      de onde vieram os dados do ementário
+function makeCourse(data, ppc, extras = {}) {
     return {
+        ...extras,
         name: `${data.name} (${ppc})`,
         ppc,
         semesters: data.semesters,
@@ -39,13 +46,20 @@ function makeCourse(data, ppc) {
 const courses = {
     1: makeCourse(ambiental, 'PPC I'),
     2: makeCourse(civil, 'PPC I'),
-    3: makeCourse(computation, 'PPC III'),
+    3: makeCourse(computation, 'PPC III', { showDetails: true }),
     4: makeCourse(eletrica, 'PPC I'),
     5: makeCourse(mecanica, 'PPC I'),
     6: makeCourse(producao, 'PPC I'),
     7: makeCourse(artes_visuais, 'PPC I'),
     8: makeCourse(ciencias_sociais, 'PPC I'),
-    9: makeCourse(computation1, 'PPC IV'),
+    9: makeCourse(computation1, 'PPC IV', {
+        showDetails: true,
+        ementario: ementarioComputacao,
+        source: {
+            label: 'PPC de Engenharia de Computação (CECOMP, 12/03/2026), seção 4.3 Ementário',
+            url: 'https://cecomp.univasf.edu.br/index.php/projeto-pedagogico-ppc/',
+        },
+    }),
     10: makeCourse(medicina_veterinaria, 'PPC I'),
 }
 
