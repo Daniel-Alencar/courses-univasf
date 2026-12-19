@@ -24,67 +24,29 @@ function countWorkTime(course) {
     return workTime;
 }
  
+function makeCourse(data, ppc) {
+    return {
+        name: `${data.name} (${ppc})`,
+        ppc,
+        semesters: data.semesters,
+        components: data.components,
+        workTime: countWorkTime(data),
+    };
+}
+
+// As chaves são os ids das rotas (/course/:id) e do progresso salvo no navegador:
+// não renumerar.
 const courses = {
-    1: {
-        name: ambiental.name,
-        semesters: ambiental.semesters, 
-        components: ambiental.components, 
-        workTime: countWorkTime(ambiental)
-    },
-    2: {
-        name: civil.name,
-        semesters: civil.semesters, 
-        components: civil.components, 
-        workTime: countWorkTime(civil)
-    },
-    3: {
-        name: computation.name,
-        semesters: computation.semesters, 
-        components: computation.components, 
-        workTime: countWorkTime(computation)
-    },
-    4: {
-        name: eletrica.name,
-        semesters: eletrica.semesters, 
-        components: eletrica.components, 
-        workTime: countWorkTime(eletrica)
-    },
-    5: {
-        name: mecanica.name,
-        semesters: mecanica.semesters, 
-        components: mecanica.components, 
-        workTime: countWorkTime(mecanica)
-    },
-    6: {
-        name: producao.name,
-        semesters: producao.semesters, 
-        components: producao.components, 
-        workTime: countWorkTime(producao)
-    },  
-    7: {
-        name: artes_visuais.name,
-        semesters: artes_visuais.semesters, 
-        components: artes_visuais.components, 
-        workTime: countWorkTime(artes_visuais)
-    },
-    8: {
-        name: ciencias_sociais.name,
-        semesters: ciencias_sociais.semesters, 
-        components: ciencias_sociais.components, 
-        workTime: countWorkTime(ciencias_sociais)
-    },
-    9: {
-        name: computation1.name,
-        semesters: computation1.semesters, 
-        components: computation1.components, 
-        workTime: countWorkTime(computation1),
-    },
-    10: {
-        name: medicina_veterinaria.name,
-        semesters: medicina_veterinaria.semesters, 
-        components: medicina_veterinaria.components, 
-        workTime: countWorkTime(medicina_veterinaria),
-    },
+    1: makeCourse(ambiental, 'PPC I'),
+    2: makeCourse(civil, 'PPC I'),
+    3: makeCourse(computation, 'PPC III'),
+    4: makeCourse(eletrica, 'PPC I'),
+    5: makeCourse(mecanica, 'PPC I'),
+    6: makeCourse(producao, 'PPC I'),
+    7: makeCourse(artes_visuais, 'PPC I'),
+    8: makeCourse(ciencias_sociais, 'PPC I'),
+    9: makeCourse(computation1, 'PPC IV'),
+    10: makeCourse(medicina_veterinaria, 'PPC I'),
 }
 
 export { courses }

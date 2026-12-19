@@ -27,9 +27,25 @@ const useStyles = makeStyles((theme) => ({
       justifyContent: 'space-between',
       position: 'static !important',
     },
+    brand: {
+      display: 'flex',
+      alignItems: 'center',
+      textDecoration: 'none',
+      '&:hover': { textDecoration: 'none' },
+    },
     img: {
-      margin: theme.spacing(2),
-      width: theme.spacing(5),
+      marginRight: theme.spacing(2),
+      height: theme.spacing(4),
+      width: 'auto',
+      display: 'block',
+    },
+    brandText: {
+      display: 'flex',
+      flexDirection: 'column',
+      justifyContent: 'center',
+    },
+    brandTitle: {
+      lineHeight: 1.2,
     },
     date: {
       marginLeft: 0,
@@ -50,6 +66,8 @@ const useStyles = makeStyles((theme) => ({
       
         "& .MuiSelect-select": {
           backgroundColor: 'transparent',
+          paddingTop: 2,
+          paddingBottom: 0,
           paddingRight: theme.spacing(3),
         },
       
@@ -92,47 +110,34 @@ export default function Header({
         <AppBar className={classes.AppBar} elevation={0} >
             <Toolbar className={classes.Toolbar}>
 
-                <div href='/' style={{
-                    textDecoration: 'none',
-
-                    display: 'flex',
-                }}>
-                    <Link href='/' style={{
-                        textDecoration: 'none',
-
-                        display: 'flex',
-                        alignItems: 'center',
-
-                        marginLeft: 0,
-                        lineHeight: 1
-                    }}>
-                        <img src={paletteType? logoLight : logoDark } className={classes.img} alt='logo'/>
-                        <Typography 
-                            variant='h6' 
-                            color='textSecondary' 
-                            className={classes.date}
-                        >   
+                <Link href='/' className={classes.brand}>
+                    <img src={paletteType? logoLight : logoDark } className={classes.img} alt='UNIVASF'/>
+                    <div className={classes.brandText}>
+                        <Typography
+                            variant='h6'
+                            color='textSecondary'
+                            className={classes.brandTitle}
+                        >
                             Cursos UNIVASF
-                            <Typography variant="body2" color="textSecondary">
-                            {showCampusSelect && (
-                                <Select
+                        </Typography>
+                        {showCampusSelect && (
+                            <Select
                                 value={campus}
                                 onChange={(e) => setCampus(e.target.value)}
+                                onClick={(e) => e.preventDefault()}
                                 disableUnderline
                                 className={classes.selectCampus}
-                                >
+                            >
                                 <MenuItem className={classes.menuItem} value="juazeiro">
                                     Campus Juazeiro
                                 </MenuItem>
                                 <MenuItem className={classes.menuItem} value="ciências agrárias">
                                     Campus Ciências Agrárias
                                 </MenuItem>
-                                </Select>
-                            )}
-                            </Typography>
-                        </Typography>
-                    </Link>
-                </div>
+                            </Select>
+                        )}
+                    </div>
+                </Link>
 
                 <Typography 
                     className={classes.date} 
