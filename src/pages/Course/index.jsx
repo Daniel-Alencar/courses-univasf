@@ -5,6 +5,7 @@ import LinearProgressWithLabel from '../../components/Progress';
 import Header from '../../components/Header';
 import Grid from '../../containers/Grid';
 import Footer from '../../components/Footer'
+import MontarGrade from '../../components/MontarGrade';
 import { ContainerGrid } from './styles';
 import { useHistory } from "react-router";
 
@@ -72,6 +73,7 @@ export default function Course({paletteType, setPaletteType}) {
                 value={progress} 
                 id={id} 
             />
+            <MontarGrade id={id} />
             <ContainerGrid> 
                 <Grid 
                     id={id} 
