@@ -1,0 +1,2023 @@
+{
+  "fonte": {
+    "label": "PPC de Engenharia de Computação (CECOMP, 12/03/2026), seção 4.3 Ementário",
+    "url": "https://cecomp.univasf.edu.br/index.php/projeto-pedagogico-ppc/"
+  },
+  "disciplinas": {
+    "AE": {
+      "nome": "Administração para Engenharia",
+      "sigla": "AE",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Apresentar ao estudante os conceitos básicos de administração e a sua relação com a Engenharia.",
+      "ementa": "Administração científica. Taylor. Estudo dos tempos e movimentos. Escola Normativa. Fayol. Escola das Relações Humanas. Conceitos de organização e de empresas. Estudos das seguintes funções administrativas: organização, direção, planejamento e controle. Gestão de pessoas. Noções de marketing. Eficiência, eficácia e competitividade. Tomada de decisões. Tópicos de qualidade e produtividade. Planejamento estratégico. Logística. Terceirização e globalização.",
+      "bibliografia": {
+        "basica": [
+          "CHIAVENATO, I. Introdução a Teoria Geral da Administração. 5a ed. Elsevier, 2003.",
+          "MAXIMIANO, A.A. Introdução à Administração. Atlas, 2002"
+        ],
+        "complementar": [
+          "FAYOL, H. Administração Industrial e Geral. Atlas, 1990.",
+          "KOTLER, P. Administração de Marketing. 5a ed. Atlas, 1998.",
+          "MAXIMIANO, A.A. Teoria Geral da Administração. Atlas, 2005.",
+          "GALVÃO, A.N. Logística e Gerenciamento da Cadeia de Distribuição. Elsevier, 2004.",
+          "RIBEIRO, A.L. Teorias da Administração. Saraiva, 2004."
+        ]
+      }
+    },
+    "AED": {
+      "nome": "Algoritmos e Estrutura de Dados",
+      "sigla": "AED",
+      "periodo": 2,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Algoritmo e Programação para Computação (APC)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Possibilitar aos alunos a utilização otimizada das diversas estruturas de dados apresentadas, levando em consideração o problema a ser resolvido ou otimizado, e também o contexto no qual ocorre esse problema.",
+      "ementa": "Noções de abstração de dados. Pilhas, filas, listas, árvores binárias e árvores AVL: alocação estática e dinâmica e algoritmos de inserção, remoção e consulta. Algoritmos recursivos. Grafos. Tabelas de hash: alocação estática e dinâmica e algoritmos de inserção, remoção e consulta. Introdução à complexidade de algoritmos, com análise de complexidade no tempo e no espaço.",
+      "bibliografia": {
+        "basica": [
+          "AARON M.T.; LANGSAM, Y.; MOSHA, J.A. Estruturas de Dados Usando C. Pearson Education, 2005.",
+          "CORMEN T.H.; LEISERSON C.E.; RIVEST, R.L. Algoritmos - Teoria e Prática. 3ª ed. Elsevier, 2012.",
+          "SEDGEWICK, R. Algorithms in C. 3ª ed. Pearson Education, 1998."
+        ],
+        "complementar": [
+          "WIRTH, N. Algoritmos e Estruturas de Dados. LTC, 1999.",
+          "ZIVIANI, N. Projeto de Algoritmos - com implementação em Pascal e C. Cengage Learning, 3ª Edição 2010."
+        ]
+      }
+    },
+    "APC": {
+      "nome": "Algoritmo e Programação para Computação",
+      "sigla": "APC",
+      "periodo": 1,
+      "optativa": false,
+      "creditos": 6,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 45,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Tornar o aluno capaz de visualizar soluções computacionais para problemas através da aplicação dos conceitos da lógica de programação e dotá-lo da capacidade de construção de programas, em linguagem de alto nível estruturada, que implementem as soluções vislumbradas.",
+      "ementa": "Conceitos de algoritmo. Algoritmo como representação da solução de problemas. Constantes. Identificadores. Palavras reservadas. Variáveis e tipos primitivos. Operadores. Expressões. Instruções. Lógica de programação estruturada. Pseudo-linguagem e seu uso na representação de algoritmos. Comandos de entrada e saída de dados. Estrutura de controle de fluxo (seqüencial, condicional e iterativa). Teorema de Böhm-Jacopini. Conceito e classificação de Linguagens de Programação. Introdução à uma Linguagem de Programação de alto nível estruturada. Ambiente de programação. Componentes da Linguagem de Programação selecionada: estrutura de um programa, identificadores, palavras reservadas, variáveis, constantes, declaração de variáveis, operações básicas, comandos de entrada e saída, estruturas de controle de fluxo, estruturas de dados homogêneas e heterogenias, modularização, escopo de nomes e tempo de vida de variáveis. passagem de parâmetros, recursividade, tipos de dados definidos pelo usuário, arquivos. Classificação e pesquisa de dados. Uso em laboratório de uma linguagem de programação de alto-nível.",
+      "bibliografia": {
+        "basica": [
+          "CORMEN, T. H. et al. Algoritmos, Teoria e Prática. 3ª ed. Campus, 2012.",
+          "SCHILDT, H. C Completo e Total. Pearson Education, 2006."
+        ],
+        "complementar": [
+          "KERNIGHAM, B. W.; RITCHIE, D. M. A Linguagem de Programação C ANSI. Elsevier, 2ª ed. 1990.",
+          "SEBESTA, R. W. Conceitos de Linguagens de Programação. 9ª ed. Bookman, 2011.",
+          "ASCENCIO, A. F. G.; CAMPOS, E. A. V. Fundamentos da Programação de Computadores. 3ª ed. Editora Pearson Education, 2012.",
+          "OLIVEIRA, A. B.; BORATTI, I. C. Introdução à Programação - Algoritmos. 4ª ed. Visual Books, 2013."
+        ]
+      }
+    },
+    "ASS": {
+      "nome": "Análise de Sinais e Sistemas",
+      "sigla": "ASS",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Cálculo Diferencial e Integral IV (CDI-IV)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Proporcionar ao estudante conhecimentos básicos para análise e projeto de sistemas lineares.",
+      "ementa": "Sinais contínuos e discretos no tempo. Operações com sinais. Tipos e propriedades de sinais. Sistemas contínuos e discretos no tempo. Sistemas lineares invariantes no tempo. Sistemas representados por equações diferenciais e de diferença. Série e transformada de Fourier. Análise de Fourier para sinais e sistemas contínuos e discretos no tempo. Amostragem de sinais contínuos no tempo. Convolução contínua e discreta. Resposta de sistemas lineares. Aplicações de sistemas lineares. Transformada de Laplace. Transformada Z.",
+      "bibliografia": {
+        "basica": [
+          "LATHI, B.P. Sinais e Sistemas Lineares. Bookman, 2006.",
+          "HAYKIN, S.; VEEN, B.V. Sinais e Sistemas. Bookman, 2006."
+        ],
+        "complementar": [
+          "OPPENHEIM, A.V. et al. Signals and Systems. 2a ed. Pearson Education, 2005."
+        ]
+      }
+    },
+    "AP": {
+      "nome": "Aprendizado Profundo",
+      "sigla": "AP",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 15,
+        "pratica": 45,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Inteligência Artificial (IA)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os alunos a projetar e avaliar projetos de aprendizado profundo.",
+      "ementa": "Revisão de Aprendizado Supervisionado; Introdução a Redes Neurais Artificiais; Backpropagation; Treinamento de Redes Neurais; Regularização e Dropout; Redes Neurais Convolucionais; Transferência de Aprendizagem; Arquiteturas de Redes Neurais; Redes Neurais Recorrentes; LSTM.",
+      "bibliografia": {
+        "basica": [
+          "Goodfellow, I., Bengio, Y., Courville, A. Deep Learning. MIT Press. 2016. http://www.deeplearningbook.org",
+          "Braga, A.P., Carvalho A.P.L., Ludermir, T.B. Redes Neurais Artificiais: teoria e aplicações. LTC, 2 a Ed. 2011."
+        ],
+        "complementar": [
+          "Zhang, A., Lipton, Z C., Li, Mu, Smola, A. J. Dive into Deep Learning. Online. 2021.",
+          "RUSSEL, S.; NOVIG, P. Inteligência Artificial. Elsevier, 2004.",
+          "OLIVEIRA NETO, R. F.. Ciência dos Dados pelo Processo de KDD. 1. ed. Petrolina: O Autor,",
+          "v. 1. 102p"
+        ]
+      }
+    },
+    "ALC": {
+      "nome": "Aspectos Legais para Computação",
+      "sigla": "ALC",
+      "periodo": 8,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Apresentar ao discente as leis e legislações que estão relacionados com o trabalho na área da computação no Brasil.",
+      "ementa": "Noções gerais de direito. Sistema constitucional brasileiro. Noções de direito civil, direito comercial, direito administrativo, direito do trabalho e direito tributário. Direito usual para engenheiros. Relação de trabalho e relação de emprego. Contrato individual e coletivo de trabalho. Legislação profissional: conceitos básicos e fundamentos da ética. Ética profissional na área da ciência e tecnologia. Ética em computação. Lei de software. Tratamento e sigilo de dados. Propriedade imaterial. Propriedade intelectual. Propriedade industrial, patentes e direitos. Responsabilidade civil e penal sobre a tutela da informação. Legislação sobre o uso de computadores, software e tecnologia. Computadores no Brasil e política nacional de informática.",
+      "bibliografia": {
+        "basica": [
+          "POLI, L.M. Direito de Autor e Software. Del Rey, 2003.",
+          "BARBOSA, D.B. Propriedade Intelectual - Direitos autorais, conexos e software. Lúmen Júris, 2003.",
+          "KANTHACK, E.D. Proteção Jurídica do software no Brasil. Juruá, 2001."
+        ],
+        "complementar": [
+          "SILVA JÚNIOR, R.L. Comércio eletrônico. RT, 2001.",
+          "LANG, S. Algebra. Springer, 2002.",
+          "REINALDO FILHO, D.R. Direito da Informática - Temas Polêmicos. Edipro, 2002.",
+          "NOGUEIRA, R. Curso de Introdução ao Estudo do Direito. 4a ed. Noeses, 2007",
+          "MONTEIRO, W.B. Curso de Direito Civil. 39a ed. Saraiva, 2003. vol. 1"
+        ]
+      }
+    },
+    "AI": {
+      "nome": "Automação Industrial",
+      "sigla": "AI",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistema de Controle I (SC-I)",
+        "Instrumentação Eletrônica (IE)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os alunos para a compreensão do sistema de automação industrial; para o controle dos eventos que ocorrem no processo de automação; para a programação de um de seus elementos básicos, o Controlador Lógico Programável, e seu uso em projeto.",
+      "ementa": "Introdução aos sistemas de automação industrial. Automação em processos contínuos. Controladores básicos. Sistemas digitais de controle distribuído (SDCD). Redes industriais: arquiteturas e tecnologias. Barramentos de campo. Redes em sistemas integrados de manufatura. Sensores e atuadores inteligentes. Controladores lógicos programáveis (CLP): arquitetura, programação. Sistemas de manufatura integrada por computador (CIM). Sistemas de transporte.",
+      "bibliografia": {
+        "basica": [
+          "MORAES, C.C., CASTRUCCI, P.B.L. Engenharia de Automação Industrial. 2ª ed. LTC. 2007. 360 p. ISBN: 9788521615323.",
+          "PETRUZELLA, Frank D. Controladores Lógicos Programáveis. AMGH Editora, 2014.",
+          "GROOVER, M.P. Automação Industrial e Sistemas de Manufatura. 3ª ed. Pearson. 2011. 581 p. ISBN 978-85-7605-871-7."
+        ],
+        "complementar": [
+          "ROSARIO, J.M. Princípios de Mecatrônica. 1ª ed. Pearson Education/Prentice Hall. 2004. 368 p. ISBN13: 9788576050100.",
+          "PRUDENTE, F. Automação Industrial PLC - Teoria e Aplicações - Curso Básico. 2ª ed. LTC.",
+          "316 p. ISBN: 9788521606147.",
+          "PRUDENTE, F. Automação Industrial PLC - Programação e Instalação. 1ª ed. LTC. 2010. 368 p. ISBN: 9788521617037.",
+          "STEVAN, Sergio Luiz; SILVA, Rodrigo Adamshuk. Automação e Instrumentação Industrial com Arduíno: Teoria e Projetos. Saraiva Educação SA, 2015.",
+          "FRANCHI, Claiton Moro; DE CAMARGO, Valter Luís Arlindo. Controladores lógicos programáveis: sistemas discretos. Saraiva Educação SA, 2008."
+        ]
+      }
+    },
+    "ADS": {
+      "nome": "Avaliação de Desempenho de Sistemas",
+      "sigla": "ADS",
+      "periodo": 9,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Modelagem e Simulação Discreta (MSD)",
+        "Rede de Computadores (RC)",
+        "Sistemas Distribuídos I (SD-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os discentes para avaliar o desempenho de sistemas computacionais.",
+      "ementa": "Introdução à avaliação de desempenho de sistemas computacionais. Técnicas de avaliação: modelagem analítica, simulação, medição. Medidas de avaliação de desempenho. Ferramentas para medição de desempenho. Seleção e caracterização de carga. Ferramentas estatísticas para análise de medições: sumarização, comparação de sistemas, modelos de regressão. Projeto e análise de experimentos. Modelagem analítica para teoria das filas. Avaliação de desempenho de sistemas de computação.",
+      "bibliografia": {
+        "basica": [
+          "Jain R. The Art of Computer Systems Performance Analysis: Techniques for Experimental Design, Measurement, Simulation, and Modeling. John Wiley, 1991. 685p.",
+          "Hines, W. W.; Montgomery, D. C.; Goldsman, D.; Borror, C. M. Probabilidade e Estatística na Engenharia. 4ed. Rio de Janeiro: LTC, 2006. 604p.",
+          "Johnson, Thienne M. S. Mesquita; Coutinho, M. Margalho. Avaliação de Desempenho de Sistemas Computacionais. Rio de Janeiro: LTC, 2011. 197p."
+        ],
+        "complementar": [
+          "Law, A. M. Simulation Modeling and Analysis. 4Th ed. New York: McGraw Hill, 2007. 768p.",
+          "Menascé, D. A.; Almeida, V. A. F.; Ddwdy, L. W. Performance by Design: Compputer Capacity Planning by Example. New Jersey: Pearson Education, 2004. 462p.",
+          "Artigos técnicos e científicos."
+        ]
+      }
+    },
+    "AL": {
+      "nome": "Álgebra Linear",
+      "sigla": "AL",
+      "periodo": 2,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Geometria Analítica (GA)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Desenvolver competência e habilidade para que o aluno aprenda os conceitos fundamentais, bem como as técnicas operatórias e suas aplicações em situações práticas.",
+      "ementa": "Espaços vetoriais: subespaços, combinação linear, base e dimensão. Transformações lineares. Matriz associada a uma transformação linear. Autovalores e autovetores. Diagonalização de operadores lineares. O produto interno. Operadores auto-adjuntos e ortogonais.",
+      "bibliografia": {
+        "basica": [
+          "STEINBRUCH, A.; WINTERLE, P. Álgebra Linear. 2a ed. Pearson Education, 2004.",
+          "BOLDRINI, J.L. et al. Álgebra Linear, 3a ed. Harbra, 1986."
+        ],
+        "complementar": [
+          "HOFFMAN, K.; KUNZE, R. Linear Algebra. Pearson Education, 1971.",
+          "LANG, S. Algebra. Springer, 2002.",
+          "LIMA, E.L. Álgebra Linear. 7a ed. IMPA, 2006."
+        ]
+      }
+    },
+    "BDA": {
+      "nome": "Banco de Dados Avançados",
+      "sigla": "BDA",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Banco de Dados II (BD-II)",
+        "Engenharia de Software II"
+      ],
+      "coRequisitos": [],
+      "objetivos": "O objetivo é colocar em prática os conhecimentos adquiridos em disciplinas anteriores, como Programação Orientada a Objetos, Engenharia de Software e Banco de dados. Para isso os alunos deverão analisar demandas e implementar projetos que atendam a demandas reais da comunidade que se encontra fora dos muros da Univasf. Por fim, apresentar um sistema funcional, que envolva desde a especificação de requisitos, a programação da aplicação e a conexão e manipulação do banco de dados.",
+      "ementa": "O conteúdo a ser trabalhado envolve comunicação e interação com o cliente e a prática de conteúdos ministrados em disciplinas anteriores, como: Programação Orientada a Objetos, Engenharia de Software, Banco de dados entre outras. As atividades voltadas para a curricularização da extensão serão realizadas por meio da metodologia exploratória, onde os estudantes formarão equipes para encontrar e analisar um problema real existente no setor produtivo local e, baseado no conteúdo das disciplinas cursadas anteriormente, desenvolver um projeto visando reduzir esse problema analisado, conforme apresentado a seguir: Serão formadas equipes com 2 ou 3 estudantes; Cada equipe irá a campo em busca de demandas reais, obrigatoriamente fora dos muros da universidade, como: empresas (públicas ou privadas), indústria, associações, institutos, organizações sem fins lucrativos, ou qualquer tipo de setor produtivo, que apresente alguma demanda real; Durante o desenvolvimento do projeto, os estudantes devem estar em contato constante com o setor produtivo (o demandante da comunidade); Após a finalização do projeto, os estudantes farão uma apresentação do sistema desenvolvido para os clientes; O professor responsável pela disciplina fará reuniões semanais para acompanhamento e orientação das equipes.",
+      "bibliografia": {
+        "basica": [
+          "ELMASRI, R. E.; NAVATHE, S. Sistemas de Banco de Dados - Fundamentos e Aplicações 4ª ed. Campus, 2005.",
+          "DATE, C. J.; Introdução a Sistemas de Bancos de Dados. Elsevier, 2002"
+        ],
+        "complementar": [
+          "DELOBEL, C.; LÉCLUSE, C.; RICHARD, P. Databases: From Relational to Object-Oriented Systems. Cengage Learning, 1995.",
+          "HARRINGTON, J. L. Banco de Dados Relacionais, 2ª ed. Elsevier, 2002.",
+          "MCLAUGHLIN, M.; BARNEY, L. Oracle Database Ajax & Web Application Develop. Pearson Education, 2008.",
+          "SILVA, R. M. Introdução ao Geoprocessamento. Feevale, 2007."
+        ]
+      }
+    },
+    "BD-I": {
+      "nome": "Banco de Dados I",
+      "sigla": "BD-I",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [
+        "Engenharia de Software I (ES-I)"
+      ],
+      "objetivos": "Transmitir informações sobre fundamentos (teórico-prático) de Banco de Dados e Sistemas gerenciadores de Banco de Dados. Aprofundar a compreensão sobre conceitos de projeto e administração de banco de dados. Desenvolver projetos para banco de dados, utilizando Sistemas Gerenciadores de Banco de Dados (SGBD) disponíveis no mercado.",
+      "ementa": "Conceitos de Banco de Dados e Sistemas Gerenciadores de Banco de Dados. Modelagem de Projetos de Banco de Dados (Modelo Entidade Relacionamento e Modelo Relacional) e normalização de dados.",
+      "bibliografia": {
+        "basica": [
+          "SILBERSCHATZ, A. KORTH, H. F.; SUDARSHAN, S. Sistema de Banco de Dados. MAKRON BOOKS, 2004;",
+          "ELMASRI, R; NAVATHE, S. B. Sistemas de Fundamentos de Banco de Dados. Ed. Campus, 2006."
+        ],
+        "complementar": [
+          "MACHADO, F; ABREU, M. Projeto de Banco de Dados ? Uma Visão Prática. Editora Érica, São Paulo, 1996.",
+          "ABREY, M. ; COREY, M. J. Oracle: Guia do Usuário, São Paulo, 1997",
+          "BOBROWSKI, S. M. Dominando o Oracle 7 & Clientes/Servidores, São Paulo, Makron Books, 1995."
+        ]
+      }
+    },
+    "BD-II": {
+      "nome": "Banco de Dados II",
+      "sigla": "BD-II",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Banco de Dados I (BD-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "O objetivo desta disciplina é implementar na prática os principais conceitos de SQL, funções especiais, Junções e comandos que possam melhorar as funcionalidades de aplicação interna do BD a partir de Stored Procedure e o uso de Triggers.",
+      "ementa": "Comandos de SQL. Linguagem de Definição de Dados (LDD). Linguagem de Manipulação de Dados (DML). Funções de Grupos. Junções entre duas ou mais tabelas (Non-Equi-Join), Junções entre a mesma tabela, UNION, INTERSECTION, NINUS/EXCEPTION. Introdução à Linguagem PL/SQL. Comandos básicos e comandos de repetição e decisão. Uso de comandos de exceção e comandos de geração de resultados. Introdução ao Stored Procedure e Triggers. Implementar na prática um projeto de banco de dados em um SGBD.",
+      "bibliografia": {
+        "basica": [
+          "ELMASRI, R; NAVATHE, S. B. Sistemas de Fundamentos de Banco de Dados, Ed. Campus, 2006.",
+          "SILBERSCHATZ, A. KORTH, H. F.; SUDARSHAN, S. Sistema de Banco de Dados. MAKRON BOOKS, 2004"
+        ],
+        "complementar": [
+          "MACHADO, F; ABREU, M. Projeto de Banco de Dados: Uma Visão Prática. Editora Érica, São Paulo, 1996.",
+          "ABREY, M. ; COREY, M. J. Oracle: Guia do Usuário, São Paulo, 1997.",
+          "BOBROWSKI, S. M. Dominando o Oracle 7 & Clientes/Servidores, São Paulo, Makron Books, 1995."
+        ]
+      }
+    },
+    "CE": {
+      "nome": "Circuitos Elétricos",
+      "sigla": "CE",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Apresentar ao aluno a teoria de circuitos elétricos, além de capacitá-lo a mensurar e a equacionar todas as variáveis referentes a estes circuitos.",
+      "ementa": "Introdução à análise de circuitos. Grandezas elétricas. Elementos de circuitos. Leis básicas de circuitos. Métodos de análise de circuitos. Análise básica. Associação de resistores. Divisores de tensão e corrente. Transformação de redes. Análise por correntes de malha e tensão dos nós. Teoremas sobre circuitos. Linearidade e superposição. Transformação de fontes. Teoremas de Thévenin e Norton. Máxima transferência de potência. Análise de circuitos via topologia de rede. Análise nodal generalizada e análise de laços. Dualidade. Circuitos transitórios RLC. Circuitos de primeira ordem. Resposta livre e resposta completa de circuitos RL e RC. Circuitos de segunda ordem: resposta livre e resposta completa de circuitos RLC.",
+      "bibliografia": {
+        "basica": [
+          "NILSSON, J.W.; RIEDEL, S.A. Circuitos Elétricos. 6a ed. LTC, 2003.",
+          "IRWIN, J.D. Análise de Circuitos em Engenharia. 4a ed. Pearson Education, 2000."
+        ],
+        "complementar": [
+          "ALEXANDER, C.K.; SADIKU, M.N.O. Fundamentos de Circuitos Elétricos. Bookman, 2003.",
+          "DORF, R.C.; SVOBODA, J.A. Introdução aos Circuitos Elétricos. 5a ed. LTC, 2003.",
+          "QUEVEDO, C.P. Circuitos Elétricos e Eletrônicos. 2a ed. LTC, 2000."
+        ]
+      }
+    },
+    "CO": {
+      "nome": "Compiladores",
+      "sigla": "CO",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Algoritmo e Estrutura de Dados (AED)",
+        "Linguagens Formais e Autômatos (LFA)",
+        "Organização e Arquitetura de Computadores (OAC)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar o aluno na síntese, análise e manipulação de especificações de linguagens de programação de alto-nível, assim como no emprego de técnicas de implementação de processadores de linguagens.",
+      "ementa": "Linguagens-fonte, objeto, de alto-nível e de baixo-nível. Especificação de linguagens de programação. Compilação e interpretação. Processadores de linguagens de programação. Máquinas reais e virtuais. Bootstrapping. Análise sintática. Análise de contexto. Ambientes de execução. Geração de código. Otimização de código independente de máquina. Otimização de código dependente de máquina.",
+      "bibliografia": {
+        "basica": [
+          "WATT D.A ; BROWN, D.F. Programming Language Processors in Java - Compilers and Interpreters. Pearson Education, 2000.",
+          "AHO, A.V. et al. Compiladores - Princípios, Técnicas e Ferramentas. 2ª ed. Pearson Education, 2007."
+        ],
+        "complementar": [
+          "PRICE, A.M.A.; TOSCANI, S.S. Implementação de Linguagens de Programação - Compiladores. Bookman, 2008.",
+          "RICARTE I. Introdução à Compilação. Elsevier, 2008.",
+          "DELAMARO, M.E. Como Construir um Compilador - Utilizando Ferramentas Java. Novatec, 2004.",
+          "LOUDEN, K.C. Compiladores - Princípios e Práticas. Cengage Learning, 2004.",
+          "GRÜNE, H.D. et al. Projeto Moderno de Compiladores - Implementação e Aplicações. Elsevier, 2001."
+        ]
+      }
+    },
+    "CG": {
+      "nome": "Computação Gráfica",
+      "sigla": "CG",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Geometria Analítica (GA)",
+        "Algoritmo e Estrutura de Dados (AED)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Apresentar conceitos, ferramentas e aplicações da Computação Gráfica, fornecer aos alunos conhecimentos sobre algoritmos e sistemas gráficos, oferecendo uma sólida compreensão das etapas da modelagem e visualização gráfica e proporcionar o desenvolvimento de aplicações gráficas nas duas e três dimensões.",
+      "ementa": "Tipos de Imagens. Percepção e Projeções 3D. Sistemas de coordenadas 2D e 3D. Primitivas Gráficas. Algoritmos de desenho de retas e curvas. Sistemas de referência, conversão entre sistemas. Representações, modelagem e geração de curvas, superfícies e sólidos. Transformações geométricas 2D e 3D. Sistema de Cores. Modelos de iluminação. Realismo visual. Linhas e superfícies escondidas. Materiais, texturas e transparência. Animação. Uso de Biblioteca (Application Programming Interface) para desenvolvimento de aplicações gráficas. Projeto e implementação de aplicação gráfica. As ações de extensão na disciplina Computação Gráfica poderão ser desenvolvidas em parcerias com escolas ou entidades assistenciais (ONGs), por meio do desenvolvimento de jogos ou aplicativos com finalidades educacionais, terapêuticas ou de diagnóstico, utilizando o conhecimento desenvolvido na disciplina para esse desenvolvimento.",
+      "bibliografia": {
+        "basica": [
+          "AZEVEDO, E.; CONCI, A. Computação Gráfica: teoria e prática. Elsevier, 2003.",
+          "COHEN, M.; MANSSOUR, I.H. OpenGL: Uma abordagem prática e objetiva. Novatec, 2006."
+        ],
+        "complementar": [
+          "FOLEY, J.D.; DAM, A.V.; FEINER, S. Computer graphics: principles and practice. 2ª ed. Pearson Education, 1997.",
+          "GOMES, J.; VELHO, L. Computação Gráfica: Imagem. 2ª ed. IMPA, 2002.",
+          "HETEM JÚNIOR, A. Fundamentos de Informática: Computação Gráfica. LTC, 2006.",
+          "WRIGHT JUNIOR, R.; LIPCHAK, B. OpenGL SuperBible, 4ª ed. Pearson Education, 2007."
+        ]
+      }
+    },
+    "CEXP": {
+      "nome": "Comunicação e Expressão",
+      "sigla": "CEXP",
+      "periodo": 1,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Desenvolver habilidades de análise e produção textual, observando a coesão e coerência, bem como as às questões gramaticais pertinentes às situações de interação verbal e escrita.",
+      "ementa": "O texto: conceito e formas. Textualidade e contexto. Tipologia textual: os textos descritivos, argumentativos e expositivos. Os gêneros textuais. O parágrafo: tópico frasal. Tipos de parágrafo. A leitura e a compreensão de textos. Texto científico e não científico: diferenças e especificidades. Estratégias de leitura e interpretação do texto. A produção textual: mecanismos de coesão e coerência. As dificuldades mais frequentes no uso da língua portuguesa: uso de conectivos (conjunções coordenativas e subordinativas e pronomes relativos).",
+      "bibliografia": {
+        "basica": [
+          "ABREU, A.S. Curso de redação. Ática, 1991.",
+          "FIORIN, J.L.; SAVIOLI, F.P. Para entender o texto: leitura e redação. Ática, 1991."
+        ],
+        "complementar": [
+          "CASTRO, B.B.C. et al. Os degraus da leitura. EDUSC, 2000.",
+          "CASTRO, B.B.C. et al. Os degraus da produção textual. EDUSC, 2003.",
+          "SAVIOLI, F.P.; FIORIN, J.L. Lições de texto: leitura e redação. Ática, 1996."
+        ]
+      }
+    },
+    "CDI-I": {
+      "nome": "Cálculo Diferencial e Integral I",
+      "sigla": "CDI-I",
+      "periodo": 1,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Despertar nos alunos o interesse pela aplicação dos conceitos do cálculo diferencial e integral nas demais disciplinas dos cursos de Engenharia. Compreender, interpretar e aplicar os conceitos de limite, derivada e integral no estudo de funções de uma variável a valores reais.",
+      "ementa": "Números reais. Funções de uma variável e seus gráficos. Limites e continuidade. Propriedades das funções contínuas. Derivada de uma função. Teorema do valor médio. Máximos e mínimos. Integral indefinida. Propriedades da integral. Integral de Riemann. Teorema fundamental do cálculo. Áreas de regiões planas.",
+      "bibliografia": {
+        "basica": [
+          "THOMAS, G. B.; WEIR, M. D.; GIORDANO, F. R. Cálculo. 10a ed. Pearson Education, 2003. vol. 1.",
+          "GUIDORIZZI, H. L. Um Curso de Cálculo. 5a ed. LTC, 2001. vol. 1."
+        ],
+        "complementar": [
+          "ANTON, H. Cálculo: um novo horizonte. 6a ed. Bookman, 2000.",
+          "PISKUNOV, N. Cálculo Diferencial e Integral. Mir, 1977. vol. 1.",
+          "STEWART, J. Cálculo. 5a ed. Pioneira, 2006. vol. 1.",
+          "SWOKOWSKI, E.W. Cálculo com Geometria Analítica. 2a ed. Pearson Education, 1994.",
+          "LEITHOLD, L. O Cálculo com Geometria Analítica. 3a ed. HARBRA, 1994."
+        ]
+      }
+    },
+    "CDI-II": {
+      "nome": "Cálculo Diferencial e Integral II",
+      "sigla": "CDI-II",
+      "periodo": 2,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Cálculo Diferencial e Integral I (CDI-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Aprender algumas técnicas de integração, e fazer algumas aplicações do cálculo diferencial. Analisar convergência de sequências e séries infinitas. Encontrar extremos de funções de mais de uma variável. Aplicações.",
+      "ementa": "Técnicas de integração: frações parciais e trigonométricas. Integrais impróprias. Sequências e séries. Convergência e divergência de séries. Convergência Absoluta e condicional. Séries de potências. Derivação e integração de Séries. Séries de Taylor e MacLaurin. Funções de Várias variáveis. Curvas de nível. Limites e Continuidade. Derivadas parciais. Diferenciabilidade. Gradiente. Derivada Direcional e plano tangente. Máximos e Mínimos. Multiplicadores de Lagrange. Aplicações.",
+      "bibliografia": {
+        "basica": [
+          "LEITHOLD, L. O Cálculo com Geometria Analítica. 3a ed. HARBRA, 1994. vols. 1 e 2."
+        ],
+        "complementar": [
+          "GUIDORIZZI, H. L. Um Curso de Cálculo. 5a ed. LTC, 2001. vols. 1,2,3 e 4.",
+          "MUNEM, M. A.; FOULIS, D. J. Cálculo. Guanabara Koogan, 1982. vols. 1 e 2.",
+          "ÁVILA, G. S.S. Cálculo de Funções de Uma Variável. 7a ed. LTC, 2003. vols. 2 e 3."
+        ]
+      }
+    },
+    "CDI-IV": {
+      "nome": "Cálculo Diferencial e Integral IV",
+      "sigla": "CDI-IV",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Cálculo Diferencial e Integral II (CDI-II)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Fornecer conhecimentos básicos de equações diferenciais.",
+      "ementa": "Equações diferenciais de primeira ordem. Equações diferenciais de segunda ordem e de ordem superior. Séries de potências. Soluções em Séries de Potências de Equações Diferenciais. Transformada de Laplace.",
+      "bibliografia": {
+        "basica": [
+          "ZILL, D. G. Equações Diferenciais com Aplicações em Modelagem. Cengage Learning, 2003.",
+          "ZILL, D. G.; CULLEN, M. R. Equações Diferenciais. Pearson Education, 2003. vol 1."
+        ],
+        "complementar": [
+          "BOYCE, W. E.; DIPRIMA, R. C. Equações Diferenciais Elementares e Problemas de Valores de Contorno. 7a ed. LTC, 2002.",
+          "EDWARDS, C. H.; PENNEY, D. E. Equações Diferenciais Elementares com Problemas de Contorno. Pearson Education, 1995."
+        ]
+      }
+    },
+    "CN": {
+      "nome": "Cálculo Numérico",
+      "sigla": "CN",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Álgebra Linear (AL)",
+        "Algoritmo e Programação para Computação (APC)",
+        "Cálculo Diferencial e Integral II (CDI-II)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Oferecer ao estudante a oportunidade de lhe aprender alguns métodos numéricos com sua fundamentação teórica, vantagens e dificuldades computacionais. No decorrer do curso serão vistos métodos para a determinação de raízes de funções algébricas, polinomiais e transcedentais, meios de solucionar sistemas lineares de equações, integração numérica e interpolação numérica.",
+      "ementa": "Noções básicas sobre erros. Representação numérica. Zeros reais de funções reais. Métodos de resolução de equações. Resolução de sistemas de equações lineares: métodos diretos e métodos iterativos. Interpolação e extrapolação. Integração Numérica. Regra dos Trapézios. Regra de Simpson.",
+      "bibliografia": {
+        "basica": [
+          "RUGGIERO, Marcia A. Gomes e, LOPES, Vera Lúcia da Rocha, Cálculo Numérico, Aspectos Teóricos e Computacionais, 2ª Edição, Editora Makron Books, 2004.",
+          "BARROSO, Leônidas da Conceição, BARROSO, Magali Maria de Araújo; CAMPOS FILHO, Frederico Ferreira ; CARVALHO Márcio Luiz Bunte; MAIA, Miriam Lourenço, Cálculo Numérico - 2.ª Edição, Editora Harbra."
+        ],
+        "complementar": [
+          "FRANCO, Neide Bertoldi. Cálculo Numérico. Editora Prentice Hall, 2006.",
+          "PRESS, WILLIAM H., TEUKOLSKY, SAUL A. Métodos Numéricos Aplicados - Rotinas em C++. Artmed. 3 Ed. 2011."
+        ]
+      }
+    },
+    "ECS": {
+      "nome": "Elementos de Criptografia e Segurança",
+      "sigla": "ECS",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Algoritmo e Programação para Computação (APC)"
+      ],
+      "coRequisitos": [
+        "Redes de Computadores (RC)"
+      ],
+      "objetivos": "Introduzir conceitos teóricos e práticos relacionados com a criptografia e os serviços de segurança em redes de computadores, aplicativos na Internet e sistemas distribuídos de forma geral. Ao final da disciplina o aluno deverá ser capaz de compreender os fundamentos da criptografia bem como debater questões legais relacionadas.",
+      "ementa": "Introdução à Criptografia, teoria geral dos números, cifras simétricas, cifras assimétricas, funções de hash, serviços de segurança, gerenciamento e distribuição de chaves, protocolos de segurança na Internet, software malicioso, tipos de ataque, sistemas de defesa, aspectos éticos e legais.",
+      "bibliografia": {
+        "basica": [
+          "STALLINGS, W. (2016). Cryptography and Network Security: Principles and Practice, 7th Edition, Pearson. ISBN-13: 978-0134444284, ISBN-10: 0134444280.",
+          "TANENBAUM, A.; BOS, H. (2016). Sistemas Operacionais Modernos, 4ª Ed, Person Brasil. ISBN: 8543005671"
+        ],
+        "complementar": [
+          "SINGH, S. (1999). The code book: the science of secrecy from ancient Egypt to quantum cryptography, Anchor Books. ISBN-10: 0385495323, ISBN-13: 978-0385495325.",
+          "WYKES, S. (2016). Criptografia Essencial, 1ª Edição, Elsevier. ISBN-10: 8535286055, ISBN-13: 978-8535286052.",
+          "B. SCHNEIER (2015). Applied Cryptography: Protocols, Algorithms and Source Code in C, 20th Edition, Wiley. ISBN-10: 1119096723, ISBN-13: 978-1119096726."
+        ]
+      }
+    },
+    "EA": {
+      "nome": "Eletrônica Analógica",
+      "sigla": "EA",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Circuitos Elétricos (CE)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Estabelecer critérios e técnicas de síntese e análise de circuitos contendo componentes eletrônicos nãolineares, identificando características determinantes para aplicação em sistemas práticos de interesse tecnológico.",
+      "ementa": "Introdução a sistemas analógicos. Diodos. Transistores de Efeito de Campo MOS. Transistores Bipolares de Junção. Amplificadores operacionais. Resposta em frequência de amplificadores. Ensinar para a comunidade externa de escolas do ensino básico princípios básicos da eletrônica analógica.",
+      "bibliografia": {
+        "basica": [
+          "SEDRA, A.S.; SMITH, K.C. Microeletrônica. 4a ed. Pearson Education, 2000.",
+          "BOYLESTAD, R.L.; NASHELSKY, L. Dispositivos Eletrônicos e Teoria de Circuitos. 8a ed. Pearson Education, 2004"
+        ],
+        "complementar": [
+          "REZENDE, S.M. A Física dos Materiais e Dispositivos Semicondutores. Editora da Física, 2004.",
+          "MILLMAN, J.; HALKIAS, C.C. Eletrônica: Dispositivos e Circuitos. 2a ed. Pearson Education,",
+          "vol 1."
+        ]
+      }
+    },
+    "ED": {
+      "nome": "Eletrônica Digital",
+      "sigla": "ED",
+      "periodo": 2,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Introdução a Engenharia da Computação (IEC)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Proporcionar ao estudante uma visão geral de análise e projeto de circuitos digitais.",
+      "ementa": "Resumo histórico da evolução dos sistemas digitais. Álgebra de Boole (teoremas). Portas lógicas. Parâmetros físicos e limitações de portas lógicas e circuitos integrados. Circuitos combinacionais. Técnicas de minimização de hardware. Implementação de dispositivos elementares de memória (latchs e flip-flops). Linguagens de descrição de hardware. Compiladores Verilog, SystemVerilog e implementação de módulos básicos. Códigos. Circuitos codificadores e decodificadores. Sistemas numéricos. Circuitos Aritméticos.",
+      "bibliografia": {
+        "basica": [
+          "TOCCI, Ronald J.; WIDMER, Neal S.;MOSS, Gregory L.. Sistemas Digitais : princípios e aplicações. 10. ed. Sao Paulo: Pearson Prentice Hall, 2007."
+        ],
+        "complementar": [
+          "GROB, Bernard. Basic Electronics. 8. ed. Ohio: Glencoe/McGraw-Hill, 1997.",
+          "IDOETA, I. V. e CAPUANO, F. G. Elementos de Eletrônica Digital. Editora Érica."
+        ]
+      }
+    },
+    "EMP": {
+      "nome": "Empreendedorismo",
+      "sigla": "EMP",
+      "periodo": 9,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Apresentar os princípios e teorias que permitam desenvolver a compreensão e a habilidade dos processos empreendedores básicos envolvidos e influentes na administração.",
+      "ementa": "Conceito e importância dos termos empreendedor e empreendedorismo; perfil empreendedor; empreendedorismo corporativo, estudo dos mecanismos e procedimentos para criação de empresas; postura empreendedora; Sistemas de gerenciamento, técnicas de negociação; Identificando oportunidade de negócio; compreensão de mercado; Plano de Negócio: considerações e estrutura; Qualidade e competitividade.",
+      "bibliografia": {
+        "basica": [
+          "DOLABELA, F. Oficina do empreendedor. Cultura, 1999.",
+          "DOLABELA, F. Pedagogia empreendedora. Cultura, 2003.",
+          "DOLABELA, F. Empreendedorismo: uma forma de ser. AED, 2004"
+        ],
+        "complementar": [
+          "DOLABELA, F. O Segredo de Luísa. Cultura, 1999.",
+          "FILLION, L.J. Um roteiro para desenvolver o empreendedorismo. FIEP/IEL, 2003.",
+          "DORNELAS, J.C.A. Empreendedorismo Corporativo: Como Ser Empreendedor, Inovar e se Diferenciar na sua Empresa. Elsevier, 2003.",
+          "SARKAR, S. O empreendedor inovador : faça diferente e conquiste seu espaço no mercado. Elsevier, 2008.",
+          "FEGER, J.E. et al. Empreendedores sociais e privados : reflexções sobre suas características comportamentais. Revista Gestão Organizacional. Unochapecó, 2008. vol 1. n 2. p 102-118."
+        ]
+      }
+    },
+    "ES-I": {
+      "nome": "Engenharia de Software I",
+      "sigla": "ES-I",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Programação Orientada a Objetos (POO)"
+      ],
+      "coRequisitos": [
+        "Banco de Dados I (BD-I)"
+      ],
+      "objetivos": "Transmitir informações sobre métodos, ferramentas e procedimentos que possibilitam ao engenheiro de software desenvolver sistemas de software com qualidade. Aprofundar a compreensão sobre análise e projeto estruturado de software; conhecer e discutir o processo de desenvolvimento de sistemas de software, as técnicas de trabalho em grupo, a estimativa de custos e análise de requisitos; técnicas de manutenção, do projeto de interface, da documentação das padronizações existentes; e proporcionar o uso de Ferramentas CASE em problemas práticos no âmbito do desenvolvimento de software.",
+      "ementa": "Conceitos gerais de Engenharia de Software; Modelos de Processo: Cascata, Prototipação, Espiral, Desenvolvimento Ágil e outros. Modelar um projeto seguindo as etapas de um modelo de processo: Engenharia de Requisitos (Plano de Negócio, Planejamento estratégico, Requisitos básicos do Software, Prototipação. Etapa de Projeto: Desenvolver a etapa de projeto preliminar e detalhado utilizando uma ferramenta Case. Estudar as principais etapas de Apoio para o desenvolvimento de Software com Qualidade (Revisão, Validação e Teste).",
+      "bibliografia": {
+        "basica": [
+          "PRESSMAN, Roger S. Engenharia de Software. 8ª ed. São Paulo: Makron Books, 2016.",
+          "SOMMERVILLE, Ian. Engenharia de Software. 9ª ed. São Paulo: Addison-Wesley, 2011."
+        ],
+        "complementar": [
+          "PFLEEGER, SHARI LAWRENCE. Engenharia de Software - Teoria e Prática. 2ª ed. São Paulo: Prentice Hall."
+        ]
+      }
+    },
+    "ES-II": {
+      "nome": "Engenharia de Software II",
+      "sigla": "ES-II",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Engenharia de Software I (ES-I)",
+        "Banco de Dados I (BD-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Transmitir informações sobre métodos, ferramentas e procedimentos de uma implementação de um Sistema Orientado a Objetos. Conhecer os principais padrões de projeto. Aprofundar a compreensão sobre análise e projeto orientado a objetos; Estudar e aprofundar o processo Unificado Rational (RUP) utilizando uma ferramenta Case que implemente os diagramas da UML. Praticar o uso de desenvolvimento de um Sistema completo OO, suas etapas, projetos de interfaces e também conexões com um SGBD (a definir). Estudar os conceitos básicos do Teste de software OO.",
+      "ementa": "Introduzir os principais conceitos de Desenvolvimento baseado na Orientação a Objetos; Conceitos de Padrões de Projeto; Estudar os conceitos de Reuso de Software; Estudar os princípios da Modelagem de Projetos Orientados a Objetos usando a UML (Diagramas e exemplos práticos); Estudar o Processo Unificado Rational (RUP) e Exemplificar a modelagem de classes de Interface, Conexão com Banco de Dados e Aplicações na produção de software OO usando a UML; Estudar as etapas de Apóio ao desenvolvimento de Software OO: Uso de Ferramentas Case, Documentação dos diagramas, geração de código, Re-engenharia e as principais técnicas de Teste de Software OO.",
+      "bibliografia": {
+        "basica": [
+          "SOMMERVILLE, Ian. Engenharia de Software. 9ª ed. São Paulo: Addison-Wesley, 2011.",
+          "RUMBAUGH, J; BLAHA, M.,. Modelagem e Projetos Baseados em Objetos com UML 2. Campus, 2006.",
+          "JACOBSON, I, BOOCH, G., RUMBAUGH, J. Uml - Guia Do Usuário. 1ª ed. Campus, 2006."
+        ],
+        "complementar": [
+          "GAMMA, E.; HELM, R., JOHNSON, R., VLISSIDES, J. Padrões de Projeto. Bookman, 2000.",
+          "LARMAN, C. Utilizando Uml e Padrões. 3ª ed. Bookman, 2007."
+        ]
+      }
+    },
+    "ES-III": {
+      "nome": "Engenharia de Software III",
+      "sigla": "ES-III",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Engenharia de Software I (ES-I)",
+        "Banco de Dados I (BD-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Construir um projeto de software estudando as necessidades reais da sociedade local. Permitir que os discentes tenham o conhecimento das necessidades da sociedade local que sejam passíveis de serem atendidas por soluções de softwares. Ensinar ao discente as técnicas de obtenção dos requisitos através da prática com situações reais. Conhecimento de ferramentas de auxílio ao desenvolvimento de software. Transmitir ao discente os conhecimentos necessários para a implantação do software junto a clientes reais. Aprender a utilizar o desenvolvimento baseado em componentes utilizando frameworks. Trabalhar as visões da manutenção do software. Ensinar o discente a gerenciar, a configurar e controlar as versões e alterações de softwares. Apresentar técnicas de controle do trabalho cooperativo suportado por computador. Habilitar o discente a planejar e desenvolver projetos de software como auxílio de ferramentas; apresentar as principais técnicas da fase de implantação de software. Ensinar ao discente as técnicas de gerenciamento, configuração e controle de versões e alterações de software. Construir soluções inovadoras que venham a atender as necessidades da sociedade local, proporcionando assim uma integração extensionista do curso de Engenharia da Computação.",
+      "ementa": "Estudo dos potenciais parceiros da sociedade local da região do Vale do São Francisco para a busca dos requisitos de softwares. Estudo de técnicas de elicitação de requisitos que melhor se enquadram para cada tipo de projeto. Estudo de ambientes e ferramentas de apoio ao desenvolvimento e manutenção de software; Planejar a Implantação do Software: Planejamento de treinamento (Manual de usuário e Geração de Check List funcionais), Aceitação do Usuário (Geração da Coleta de Erros e controle de dúvidas); Gerenciamento de Configuração: controle de versão, controle de alterações e Controle do Trabalho Cooperativo Suportado por Computador (CSCW); Ambientes para Desenvolvimento de software e Desenvolvimento de Software utilizando Frameworks; Desenvolvimento de softwares para dispositivos móveis. Apresentação dos resultados dos projetos para a Sociedade.",
+      "bibliografia": {
+        "basica": [
+          "SOMMERVILLE, Ian. Engenharia de Software. 9ª ed. São Paulo: Addison-Wesley, 2011.",
+          "PRESSMAN, Roger S. Engenharia de Software. 6ª ed. São Paulo: Makron Books, 2006."
+        ],
+        "complementar": []
+      }
+    },
+    "EPC": {
+      "nome": "Estatística e Probabilidade para Computação",
+      "sigla": "EPC",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Cálculo Diferencial e Integral I (CDI-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar discentes para aplicar a estatística para a compreensão dos fenômenos aleatórios presentes nas áreas de computação e afins.",
+      "ementa": "Conceitos Básicos. População e amostra. Amostragem. Estatística descritiva. Probabilidades. Variáveis aleatórias discretas e contínuas. Modelos de distribuições discretas. Modelos de distribuições contínuas. Introdução à Inferência estatística. Testes de hipóteses. Correlação e Regressão.",
+      "bibliografia": {
+        "basica": [
+          "Hines, W. W., Montgomery, D. C., Goldsman, D., Borror, C. M. Probabilidade e Estatística na Engenharia. 4ed. Rio de Janeiro: LTC, 2006. 604p.",
+          "Montgomery, D. C.; Runger, G. C. Estatística Aplicada e Probabilidade para Engenheiros. 5ed. Rio de Janeiro: LTC, 2012. 548p."
+        ],
+        "complementar": [
+          "Larson, Ron; Farber, Betsy. Estatística Aplicada. 6ed. Pearson, 2016. 672p.",
+          "Artigos técnicos e científicos."
+        ]
+      }
+    },
+    "FS": {
+      "nome": "Fábrica de Software",
+      "sigla": "FS",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 15,
+        "pratica": 45,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Engenharia de Software II (ES-II)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Ensinar as bases estratégicas para montar uma Fábrica de Software; Conhecer as dinâmicas para dimensionar qual o Processo de Desenvolvimento de Software de Acordo com o Projeto; Aplicação na prática de Modelos de Fábrica de Software; conhecimento das técnicas para Implantação da Fábrica de Software; Prática através de simulação de vendas de software; técnicas de Análise de Mercado; Estudo e aplicação de práticas de Marketing e Comunicações.",
+      "ementa": "Paradigma e Conceitos de Fábrica de Software, Processo de Desenvolvimento de Software de Acordo com o Projeto; Componentes da Fábrica de Software; Modelos de Fábrica de Software; Implantação da Fábrica de Software; Engenharia de Vendas; Análise de Mercado; O planejamento do Material de Apoio: Marketing e Comunicações.",
+      "bibliografia": {
+        "basica": [
+          "SOMMERVILLE, Ian. Engenharia de Software. 9ª ed. São Paulo: Addison-Wesley, 2011.",
+          "PRESSMAN, Roger S. Engenharia de Software. 6ª ed. São Paulo: Makron Books, 2006."
+        ],
+        "complementar": [
+          "FERNANDES, Aguinaldo Aragon; TEIXEIRA, Descartes De Souza. Fábrica de software. São Paulo: Atlas, 2004.",
+          "PEREIRA, Aisa. Vendendo software. Novatec Editora, 2004."
+        ]
+      }
+    },
+    "FE-A": {
+      "nome": "Física Experimental A",
+      "sigla": "FE-A",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 60,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Física Teórica I (FT-I)"
+      ],
+      "coRequisitos": [
+        "Física Teórica II (FT-II)"
+      ],
+      "objetivos": "Permitir que o estudante realize experimentos em laboratório consolidando a base teórica desenvolvida no curso de Física I e II.",
+      "ementa": "Erros, desvios, incertezas, construção de gráficos, composição de forças, movimento com aceleração constante, segunda lei de newton, colisões, dinâmica de rotações, momento de inércia, lei de hooke, movimento harmônico simples (pêndulo simples e sistema massa mola), dilatação de fluídos, termômetros a gás, lei dos gases perfeitos, calor latente de fusão e de vaporização.",
+      "bibliografia": {
+        "basica": [
+          "RESNICK, R.; WALKER, J.; HALLIDAY, D. Fundamentos de Física: Mecânica. LTC. vol. 1.",
+          "YOUNG, H.D.; FREEDMAN, R.A. Física I : Mecânica. 10a ed. Pearson Education.",
+          "NUSSENZVEIG, H.M. Curso de Física Básica: fluidos, oscilações e ondas, calor. Edgard Blücher, 2001.",
+          "HEWITT, P. Física Conceitual. Bookman, 2002."
+        ],
+        "complementar": [
+          "RESNICK, R.; WALKER, J.; KRANE, K.S. Física. LTC. vol. 1.",
+          "NUSSENZVEIG, H.M. Curso de Física Básica: Mecânica. Edgard Blücher.",
+          "TREVIL, J.; HAZEN, R. Física Viva. LTC, 2006. vol. 1.",
+          "PIANCENTINI, J.; GRANDI, B.C.S.; HOFAMAN, M.P. Introdução ao laboratório de física. UFSC, 2001."
+        ]
+      }
+    },
+    "FT-I": {
+      "nome": "Física Teórica I",
+      "sigla": "FT-I",
+      "periodo": 2,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Permitir que o estudante entenda os fenômenos físicos, com uma base teórica sólida, bem como suas causas e consequências, e que possa identificar, analisar e resolver problemas que envolvam tais fenômenos.",
+      "ementa": "Cinemática (vetores, movimento em uma, duas e três dimensões). Dinâmica da partícula. Trabalho e energia. Conservação de energia. Conservação do momento linear. Colisões. Cinemática da rotação. Dinâmica da rotação. Equilíbrio dos corpos rígidos. Gravitação.",
+      "bibliografia": {
+        "basica": [
+          "HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física: Mecânica. 7a. ed. LTC,",
+          "vol. 1.",
+          "HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física: Gravitação, Ondas e Termodinâmica. 8a ed. LTC, 2008. vol. 2."
+        ],
+        "complementar": [
+          "RESNICK, R.; HALLIDAY, D.; KRANE, K.S. Física 1. 5a ed. LTC, 2003.",
+          "RESNICK, R.; HALLIDAY, D.; KRANE, K.S. Física 2. 5a ed. LTC, 2003.",
+          "NUSSENZVEIG, H.M. Curso de Física Básica: Mecânica. 4a ed. Edgard Blücher, 2002.",
+          "SEARS, F.W. et al. Física. 10a ed. Pearson Education, 2004."
+        ]
+      }
+    },
+    "FT-II": {
+      "nome": "Física Teórica II",
+      "sigla": "FT-II",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Física Teórica I (FT-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Permitir que o estudante possa entender os fenômenos físicos, com uma base teórica sólida, bem como suas causas e consequências,e que possa identificar, analisar e resolver problemas que envolvam tais fenômenos.",
+      "ementa": "Estática dos fluidos. Dinâmica dos fluidos. Oscilações. Ondas em meios elásticos. Ondas sonoras. Temperatura. Primeira Lei da Termodinâmica. Teoria cinética dos gases. Segunda Lei da Termodinâmica e Entropia.",
+      "bibliografia": {
+        "basica": [
+          "HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física: Gravitação, Ondas e Termodinâmica. 8a ed. LTC, 2008. vol. 2.",
+          "RESNICK, R.; HALLIDAY, D.; KRANE, K.S. Física 2. 5a ed. LTC, 2003."
+        ],
+        "complementar": [
+          "NUSSENZVEIG, H.M. Curso de Física Básica 2 : Fluidos, Oscilações, Ondas e Calor. 4a ed. Edgard Blücher, 2002.",
+          "SEARS, F.W. et al. Física. 10a ed. Pearson Education, 2004."
+        ]
+      }
+    },
+    "FT-III": {
+      "nome": "Física Teórica III",
+      "sigla": "FT-III",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Física Teórica II (FT-II)",
+        "Cálculo Diferencial e Integral II (CDI-II)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Possibilitar ao aluno desenvolver a abordagem teórica na Física. Revisão crítica dos principais conceitos iniciados nos cursos de segundo grau, desenvolvendo-os numa conceituação de nível mais avançado. Estabelecer vínculos interdisciplinares a serem aplicados em problemas e situações práticas e que visam a formação do Engenheiro.",
+      "ementa": "Carga e matéria. O campo elétrico. A lei de Gauss. Potencial elétrico. Capacitores e dielétricos. Corrente e resistência elétrica. A força eletromotriz e circuitos elétricos. O campo magnético. A lei de Ampère. A lei de Faraday. Indutância. Circuitos de corrente alternada.",
+      "bibliografia": {
+        "basica": [
+          "SEARS, F.W. et al. Física 3 : Eletromagnetismo. 10a ed. Pearson Education, 2004.",
+          "RESNICK, R.; HALLIDAY, D.; KRANE, K.S. Física 3. 5a ed. LTC, 2003"
+        ],
+        "complementar": [
+          "HALLIDAY, D.; RESNICK, R.; WALKER, J. Fundamentos de Física. 8a ed. LTC, 2006. vol. 3.",
+          "NUSSENZVEIG, H.M. Curso de Física Básica 3 : Eletromagnetismo. Edgard Blücher, 2002."
+        ]
+      }
+    },
+    "GA": {
+      "nome": "Geometria Analítica",
+      "sigla": "GA",
+      "periodo": 1,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Proporcionar ao aluno uma interação entre os conhecimentos da geometria espacial com o conhecimento matemático numa forma mais abstrata; capacitando-o para o desenvolvimento de competências relacionadas a esta área do conhecimento tão importante nos curso de Engenharia.",
+      "ementa": "Vetores, Operações com vetores, Base e mudança de base, ângulo entre vetores,Produto Escalar, Produto Vetorial, Produto Misto, Retas e Planos em R3, Distância, ângulos e Posições Relativas. Mudança de Coordenadas em R2. Cônicas, Equação Geral das Cônicas. Superfícies.",
+      "bibliografia": {
+        "basica": [
+          "CAMARGO, I.; BOULOS, P. Geometria Analítica: um tratamento vetorial. 5a ed. Pearson Education, 2005.",
+          "REIS, G.L.; SILVA, V.V. Geometria Analítica. 2a ed. LTC, 1996."
+        ],
+        "complementar": [
+          "WINTERLE, P. Vetores e Geometria Analítica. Pearson Education, 2000.",
+          "CONDE, A. Geometria Analítica. Atlas, 2004.",
+          "LIMA, E.L. Geometria Analítica e Álgebra Linear. 2a ed. IMPA, 2001."
+        ]
+      }
+    },
+    "IE": {
+      "nome": "Instrumentação Eletrônica",
+      "sigla": "IE",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas Microcontrolados (SM)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Proporcionar ao estudante uma visão geral do universo concernente à instrumentação eletrônica de processos e procedimentos metrológicos e analíticos.",
+      "ementa": "Conceitos de instrumentação. Sinais e ruído. Circuitos de condicionamento de sinais. Sensores e transdutores. Metodologias e ferramentas para desenvolvimento de sistemas de instrumentação eletrônica. Projeto de instrumentação eletrônica moderno. Ensino teórico e prático de sistemas de instrumentação eletrônica em escolas do ensino básico, empresas de tecnologia entre outras.",
+      "bibliografia": {
+        "basica": [
+          "BALBINOT, A.; BRUSAMARELLO, V. J. Instrumentação e Fundamentos de Medidas. LTC, 2006, vols. 1 e 2.",
+          "WILSON, J.S. Sensor Technology Handbook. Elsevier, 2005.",
+          "DALLY, J.W.; RILLEY, W.F.; MCCONNEL, K. G. Instrumentation for Engineering Measurement. John Wiley & Sons, 1993."
+        ],
+        "complementar": [
+          "SEDRA, A.S.; SMITH, K.C. Microeletrônica. 5a ed. Pearson Education, 2006.",
+          "AHELFRICK, A.D; Instrumentação Eletrônica Moderna e Técnicas de Medição PHB, 1994.",
+          "BOYLESTAD, R.; NASHELSKY, L. Dispositivos Eletrônicos e Teoria de Circuitos PHB, 1994.",
+          "MALVINO, A. P. Eletrônica. Pearson Education, 4a ed., 1993, vols. 1 e 2."
+        ]
+      }
+    },
+    "IA": {
+      "nome": "Inteligência Artificial",
+      "sigla": "IA",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Lógica para Computação (LC)",
+        "Algoritmo e Estrutura de Dados (AED)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os alunos à criação de soluções para problemas em computação usando técnicas da inteligência artificial.",
+      "ementa": "Notas Históricas. Agentes Inteligentes. Métodos de Busca com informação e heurística. Busca Competitiva. Algoritmos Genético e Colônia de Formigas. Agentes Lógicos. Conhecimento incerto e raciocínio probabilístico. Introdução à Aprendizagem de Máquina e a algoritmos de aprendizagem. Sistemas Especialistas.",
+      "bibliografia": {
+        "basica": [
+          "Russell, S.; Norvig, P. Inteligência Artificial. Elsevier, 3ª Ed. 2013.",
+          "Luger, G. Inteligência Artificial. Pearson, 6º edição. 2014.",
+          "Braga, A.P., Carvalho A.P.L., Ludermir, T.B. Redes Neurais Artificiais: teoria e aplicações. LTC, 2ª Ed. 2011."
+        ],
+        "complementar": [
+          "Lopes, H. S., Takahashi, R. H. C. Computação Evolucionária em Problemas de Engenharia. Omnipax, 1ª Ed. 2011.",
+          "Witten, I. H. and Frank, E. Data Mining: Practical Machine Learning Tools and Techniques. Morgan Kaufmann, 3ª Ed. 2011.",
+          "BARRETO, J.M. Inteligência Artificial, uma abordagem híbrida. PPP, 2001.",
+          "BITTENCOURT, G. Inteligência Artificial. Ferramentas e teorias. UFSC, 2006."
+        ]
+      }
+    },
+    "IEC": {
+      "nome": "Introdução à Engenharia de Computação",
+      "sigla": "IEC",
+      "periodo": 1,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Fornecer uma visão geral da área de informática e preparar uma base de conhecimento a ser utilizado posteriormente nas disciplinas vindouras.",
+      "ementa": "A engenharia e o engenheiro. Perfil profissional do engenheiro de computação. Campo de atuação do engenheiro de computação. Regulamentação profissional. Estrutura e objetivos do curso. Ciência e tecnologia. Histórico e evolução dos computadores. Introdução à computação. Características básicas dos computadores: hardware e software. Componentes básicos dos computadores: memória, unidade central de processamento, entrada e saída. Modelo de von Neumann. Software básico e programas aplicativos. Interface homem-máquina e máquina-máquina. Sistemas de numeração: representação numérica e conversão de base.",
+      "bibliografia": {
+        "basica": [
+          "MARÇULA,M.; BENINI FILHO, P. A. Informática. Conceitos e Aplicações. 1a ed. Érica, 2013."
+        ],
+        "complementar": [
+          "CAPRON, H.L.; JOHNSON, J.A. Introdução à Informática. Pearson Education, 2004",
+          "BAZZO, W.A.; PEREIRA, L.T.V. Introdução à Engenharia. 6a ed. UFSC, 2005.",
+          "NORTON, P. Introdução à Informática. Pearson Education, 2004.",
+          "VELLOSO, F.C. Informática: conceitos básicos. Elsevier, 2004."
+        ]
+      }
+    },
+    "IEE": {
+      "nome": "Introdução à Engenharia Econômica",
+      "sigla": "IEE",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Desenvolver entre os discentes o domínio básico das técnicas de elaboração, análise e seleção de projetos de investimento.",
+      "ementa": "Fluxo de caixa: representação gráfica, simbologia e conceitos fundamentais. Juros simples. Juros compostos. Desconto Simples e Desconto Composto. Planos de Financiamento.Técnicas de análise de investimentos (CAU, VPL, TIR e Taxa de Retorno Incremental e Payback descontado).",
+      "bibliografia": {
+        "basica": [
+          "LAPPONI, J. C. Matemática financeira: redesenho organizacional para o crescimento e desempenho máximos. Rio de Janeiro: Elsevier, 2005.",
+          "PILÃO, N. E.; HUMMEL, P. R. V. Matemática financeira e engenharia econômica: a teoria e a prática da análise de projetos de investimento. São Paulo: Pioneira Thomson Learning, 2004."
+        ],
+        "complementar": [
+          "CASAROTTO FILHO, N.; KOPITTKE, B. H. Análise de investimentos. São Paulo: Atlas.",
+          "SAMANEZ, C. P. Matemática financeira: aplicações à análise de investimentos. 3 ed. São Paulo: Person Prentice Hall, 2002."
+        ]
+      }
+    },
+    "LCE": {
+      "nome": "Laboratório de Circuitos Elétricos",
+      "sigla": "LCE",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [
+        "Circuitos Elétricos (CE)"
+      ],
+      "objetivos": "Conduzir atividades práticas de maneira a consolidar os conceitos e as técnicas de resolução apresentadas na teoria de Circuitos Elétricos.",
+      "ementa": "Introdução à análise de circuitos. Grandezas elétricas. Elementos de circuitos. Leis básicas de circuitos. Métodos de análise de circuitos. Análise básica. Associação de resistores. Divisores de tensão e corrente. Transformação de redes. Análise por correntes de malha e tensão dos nós. Teoremas sobre circuitos. Linearidade e superposição. Transformação de fontes. Teoremas de Thévenin e Norton. Máxima transferência de potência. Análise de circuitos via topologia de rede. Análise nodal generalizada e análise de laços. Dualidade. Circuitos transitórios RLC. Circuitos de primeira ordem. Resposta livre e resposta completa de circuitos RL e RC. Circuitos de segunda ordem: resposta livre e resposta completa de circuitos RLC.",
+      "bibliografia": {
+        "basica": [
+          "NILSSON, J.W.; RIEDEL, S.A. Circuitos Elétricos. 6a ed. LTC, 2003.",
+          "IRWIN, J.D. Análise de Circuitos em Engenharia. 4a ed. Pearson Education, 2000."
+        ],
+        "complementar": [
+          "ALEXANDER, C.K.; SADIKU, M.N.O. Fundamentos de Circuitos Elétricos. Bookman, 2003.",
+          "DORF, R.C.; SVOBODA, J.A. Introdução aos Circuitos Elétricos. 5a ed. LTC, 2003.",
+          "QUEVEDO, C.P. Circuitos Elétricos e Eletrônicos. 2a ed. LTC, 2000."
+        ]
+      }
+    },
+    "LED": {
+      "nome": "Laboratório de Eletrônica Digital",
+      "sigla": "LED",
+      "periodo": 2,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [
+        "Eletrônica Digital (ED)"
+      ],
+      "objetivos": "Experimentos sobre tópicos da ementa da disciplina de Eletrônica Digital.",
+      "ementa": "Ferramentas para simulação e projeto de sistemas digitais. Equipamentos e componentes para montagem de sistemas digitais. Equipamentos para mensuração e teste na implementação de sistemas digitais. Circuitos lógicos combinacionais. Circuitos Aritméticos. Flipflops. Contadores e registradores. Multiplexadores e demultiplexadores. Memória. Interface com o mundo analógico. Linguagem de descrição de hardware. Ferramentas para descrição de Hardware nas linguagem Verilog, SystemVerilog ou VHDL.",
+      "bibliografia": {
+        "basica": [
+          "TOCCI, Ronald J.; WIDMER, Neal S.;MOSS, Gregory L.. Sistemas Digitais : princípios e aplicações. 10. ed. Sao Paulo: Pearson Prentice Hall, 2007."
+        ],
+        "complementar": [
+          "Sutherland, Stuart; Davidmann Simon and Flake Peter. SystemVerilog® For Design. Second Edition. 2006. ISBN-10: 0-387-33399-1"
+        ]
+      }
+    },
+    "LEA": {
+      "nome": "Laboratório de Eletrônica Analógica",
+      "sigla": "LEA",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Laboratório de Circuitos Elétricos (LCE)"
+      ],
+      "coRequisitos": [
+        "Eletrônica Analógica (EA)"
+      ],
+      "objetivos": "Estabelecer critérios e técnicas de síntese e análise de circuitos contendo componentes eletrônicos nãolineares, identificando características determinantes para aplicação em sistemas práticos de interesse tecnológico.",
+      "ementa": "Introdução à sistemas analógicos. Diodos. Transistores de efeito de campo MOS. Transistores Bipolares de Junção. Amplificadores operacionais. Resposta em frequência de amplificadores. Realimentação. Osciladores.",
+      "bibliografia": {
+        "basica": [
+          "SEDRA, A.S.; SMITH, K.C. Microeletrônica. 4a ed. Pearson Education, 2000.",
+          "BOYLESTAD, R.L.; NASHELSKY, L. Dispositivos Eletrônicos e Teoria de Circuitos. 8a ed. Pearson Education, 2004."
+        ],
+        "complementar": [
+          "REZENDE, S.M. A Física dos Materiais e Dispositivos Semicondutores. Editora da Física, 2004.",
+          "MILLMAN, J.; HALKIAS, C.C. Eletrônica: Dispositivos e Circuitos. 2a ed. Pearson Education,",
+          "vol 1."
+        ]
+      }
+    },
+    "LOAC": {
+      "nome": "Laboratório de Organização e Arquitetura de Computadores",
+      "sigla": "LOAC",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Laboratório de Eletrônica Digital (LED)"
+      ],
+      "coRequisitos": [
+        "Organização e Arquitetura de Computadores (OAC)"
+      ],
+      "objetivos": "Possibilitar aos alunos a familiarização prática com uma linguagem de descrição de hardware.",
+      "ementa": "Linguagem de descrição de hardware. Lógica Combinacional. Lógica sequencial. Máquina de estado finito. Tipos de dados. Módulos parametrizados. Testbenches. Dispositivos lógicos programável.",
+      "bibliografia": {
+        "basica": [
+          "HENNESSY, J.L.; PATTERSON, D.A. Organização e Projeto de Computadores. 4a. ed. Campus, 2013.",
+          "STALLINGS, W. Arquitetura e Organização de Computadores. 8a. ed. Pearson Education, 2010.",
+          "D?AMORE, R. Vhdl - Descrição e Síntese de Circuitos Digitais. 2ª ed. LTC, 2012."
+        ],
+        "complementar": [
+          "TANENBAUM, A.S. Organização Estruturada de Computadores. Pearson Education, 2013.",
+          "PATTERSON, D.A.; Hennessy, J.L. Arquitetura de Computadores. Uma Abordagem Quantitativa. Campus, 2013."
+        ]
+      }
+    },
+    "LRC": {
+      "nome": "Laboratório de Rede de Computadores",
+      "sigla": "LRC",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 0,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [
+        "Rede de Computadores (RC)"
+      ],
+      "objetivos": "Possibilitar aos alunos a familiarização prática com conteúdos avançados de redes de computadores.",
+      "ementa": "Prática de: cabeamento estruturado, servidor de rede, Gateway, DHCP, DNS, SSH, Web, FTP, proxy, e-mail e Webmail; gerenciamento de redes e sistemas; segurança em redes e qualidade de serviços.",
+      "bibliografia": {
+        "basica": [
+          "KUROSE, J.F.; ROSS, K.W. Redes de Computadores e a Internet : Uma Abordagem Top-Down. 6a ed. Pearson Education, 2014."
+        ],
+        "complementar": [
+          "Tanenbaum, Andrew S. e J. Wetherall, David. Redes de Computadores. 5a Ed. Pearson Education, 2011."
+        ]
+      }
+    },
+    "LIBRAS": {
+      "nome": "Língua Brasileira de Sinais",
+      "sigla": "LIBRAS",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Comunicação e Expressão (CEXP)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar o aluno nos aspectos teóricos e práticos da utilização da Língua Brasileira de Sinais. Perceber o surdo como parte integrante da sociedade em sua organização social e cultural. Entender aspectos gramaticais, linguísticos e sintáticos da Libras em nível básico de conhecimento.",
+      "ementa": "As políticas de inclusão e exclusão sociais e educacionais. Filosofias educacionais na educação de surdos. Aspectos históricos e culturais, linguísticos, educacionais e sociais da surdez. Vocabulário em língua de sinais brasileira. A mediação do conhecimento através do intérprete de língua de sinais. O papel do intérprete de língua de sinais na sala de aula. A definição do que representa o intérprete- pedagógico na educação de surdos. O processo de ensino-aprendizagem da pessoa com surdez.",
+      "bibliografia": {
+        "basica": [
+          "BRITO L.F. Por uma gramática de língua de sinais. Rio de Janeiro: Tempo Brasileiro: UFRJ Departamento de Lingüística e Filosofia, 1995.",
+          "CAPOVILLA, F.; RAPHAEL, Walkíria Duarte. Dicionário Enciclopédico Ilustrado Trilíngüe da Língua de Sinais. Ed.Imprensa Oficial. São Paulo: 2001.",
+          "FELIPE, T.A.; MONTEIRO, M.S. Libras em Contexto: curso básico, livro do professor e instrutor ? Brasília: Programa Nacional de Apoio a Educação dos Surdos, MEC/SEESP, 2001."
+        ],
+        "complementar": [
+          "QUADROS, R.M.; PIMENTA, N. Curso de LIBRAS I. 2008. (3a Edição).",
+          "QUADROS, R.M.; PIMENTA, N. Curso de LIBRAS II. 2009.",
+          "QUADROS, R.M.. Aspectos da sintaxe e da aquisição da língua de sinais brasileira. Letras de Hoje, Porto Alegre, v.110, p. 125-146, 1997.",
+          "QUADROS, R.M.; KARNOPP, L.B. Língua sinais brasileira: estudos linguísticos. Porto Alegre: Artmed Editora, 2004.",
+          "SÁ, N.R.L. Cultura, Poder e Educação de Surdos. Manaus: INEP, 2002."
+        ]
+      }
+    },
+    "LFA": {
+      "nome": "Linguagens Formais e Autômatos",
+      "sigla": "LFA",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Algoritmo e Programação para Computação (APC)",
+        "Matemática Discreta (MD)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar o aluno na representação sintática de linguagens estruturadas em frases, permitindo que ele possa identificá-las, classificá-las e analisar as suas principais propriedades. Estabelecer as bases para o estudo da decidibilidade e complexidade de problemas.",
+      "ementa": "Conceitos básicos de linguagens (símbolo, alfabeto, cadeias e linguagens); Modelos de síntese (gramáticas) e análise (reconhecedores) de linguagens; Hierarquia de Chomsky; Classes de linguagens (regulares, livres de contexto, sensíveis ao contexto, recursivas e recursivamente enumeráveis), seus modelos de síntese e análise, a relação entre as classes e suas principais propriedades; Decidibilidade. A extensão em Linguagens Formais e Autômatos (LFA) será feita em escolas de Petrolina e região. Os alunos de LFA irã conduzir, com os alunos do ensino médio, atividades preparadas pelo professor da disciplina, e que consistem em jogos visando a construção das noções de linguagem. alfabeto, cadeias e gramáticas, sem todo o formalismo matemático que é comum na disciplina num curso superior. Desta maneira, espera-se motivar alunos do ensino médio para o aprofundamentgo dos estudos de linguagens e ao mesmo tempo estimular aqueles com inclinações para o raciocínio abstrato, a lógica e a matemática, a procurar cursos superiores na área de exatas.",
+      "bibliografia": {
+        "basica": [
+          "RAMOS, M.V.M.; NETO, J.J.; VEGA, I.S. Linguagens formais : teoria, modelagem e implementação. Bookman, 2009."
+        ],
+        "complementar": [
+          "MENEZES, P.B. Linguagens formais e autômatos. 5ª ed. Sagra-Luzzatto, 2005.",
+          "VIEIRA, N.J. Introdução aos fundamentos da computação. Cengage Learning, 2006.",
+          "HOPCROFT, J.E.; MOTWANI, R.; ULLMAN, J.D. Introduction to automata theory, languages and computation. 3 ª ed. 2007.",
+          "SUDKAMP, T.A. Languages and machines. 3ª ed. Pearson Education, 2006;",
+          "SIPSER, M. Introdução à teoria da computação. 2ª ed. Cengage Learning, 2007."
+        ]
+      }
+    },
+    "LC": {
+      "nome": "Lógica para Computação",
+      "sigla": "LC",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Matemática Discreta (MD)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Possibilitar aos alunos o uso da lógica como uma ferramenta para a formalização e dedução de problemas inerentes à computação.",
+      "ementa": "Introdução à Lógica; Lógica Proposicional - símbolos proposicionais, tabelas verdade, operadores lógicos, fórmulas bem formadas, tautologias, contradições, contingência, métodos de prova; Lógica de Predicados - sintaxe e semântica, interpretação das variáveis, funções e predicados, equivalência entre fórmulas, métodos de prova; Programação em Lógica - Introdução, cláusulas de Horn, resolvente e unificação,linguagem de programação Prolog. Lógicas não Clássicas - lógica modal, de multivalores e temporal.",
+      "bibliografia": {
+        "basica": [
+          "SOUZA, J.N. Lógica para Ciência da Computação. Elsevier, 2ª Ed. 2008.",
+          "BARWISE J.; ETCHEMENDY, J. Language, Proof and Logic. CSLI, 2000."
+        ],
+        "complementar": [
+          "BOOCH, G; RUMBAUGH, J.; JACOBSON, I. UML: Guia do Usuário. 2a ed. Elsevier, 2005.",
+          "SAVITCH, W. C++ Absoluto. Prentice-Hall, 2003.",
+          "SILVA, F.S.C.; FINGER, M.; MELO, A.C.V. Lógica para Computação. Cengage Learning, 2006.",
+          "DALEN, D. Logic and Structure. 3 ed. Springer-Verlag, 1994."
+        ]
+      }
+    },
+    "MD": {
+      "nome": "Matemática Discreta",
+      "sigla": "MD",
+      "periodo": 1,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Apresentar conceitos fundamentais da Matemática Discreta de modo a induzir o aluno na compreensão de conceitos da matemática fundamental para a computação e para o desenvolvimento do seu raciocínio lógico-matemático.",
+      "ementa": "Introdução à Lógica Formal e à Lógica de Predicados. Demonstrações e teoremas. Indução. Recursividade e Relações de Recorrência. Teoria de conjuntos. Princípios de Contagem. Relações. Funções parciais e totais, Funções de Hash. Introdução à Teoria dos grafos. Introdução ao estudo de árvores.",
+      "bibliografia": {
+        "basica": [
+          "Fundamentos Matemáticos para a Ciência da Computação. Gersting, J. L., 5 Ed.,LTC, 2017."
+        ],
+        "complementar": [
+          "Matemática Discreta Uma Introdução. Scheinerman, E. R., Pioneira Thomson Learning, 2003.",
+          "Matemática Discreta para Computação e Informática. Menezes, P.B., 2 Ed. Sagra Luzzato. 2005."
+        ]
+      }
+    },
+    "MADS": {
+      "nome": "Meio Ambiente e Desenvolvimento Sustentável",
+      "sigla": "MADS",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [],
+      "coRequisitos": [],
+      "objetivos": "Introduzir o estudante de engenharia da computação nas questões ambientais de preservação e sustentabilidade.",
+      "ementa": "Ecologia. Preservação e utilização de recursos naturais: poluição, impacto ambiental e desenvolvimento sustentável. Reciclagem. Legislação.",
+      "bibliografia": {
+        "basica": [
+          "ELY, A. Economia do Meio Ambiente: Uma Apreciação Introdutória Interdisciplinar da Poluição, Ecologia e Qualidade Ambiental. Porto Alegre: Fundação de Economia e Estatística, 1986.",
+          "FOGLIATTI, M.C. et al. Avaliação de impactos ambientais: transporte. Interciência, 2004."
+        ],
+        "complementar": [
+          "MANDELLI, S.M.C. Tratamento de Resíduos Sólidos: compêndio de publicações. Ed. do Autor, 1991.",
+          "RICHTER, C.A.; NETTO, J.M.A. Tratamento de Água Tecnologia Atualizada. Edgard Blücher, 1991."
+        ]
+      }
+    },
+    "MP": {
+      "nome": "Metodologia da Pesquisa",
+      "sigla": "MP",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 2,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Comunicação e Expressão (CEXP)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Levar à compreensão dos processos de ensino e pesquisa, enquanto elementos integrados na construção do conhecimento científico, possibilitando aos estudantes a apropriação do conhecimento das técnicas e métodos para a elaboração de trabalhos científicos.",
+      "ementa": "O papel da ciência. Tipos de conhecimento. Método e técnica. O processo de leitura. Citações bibliográficas. Trabalhos acadêmicos: tipos, características e composição estrutural. O projeto de pesquisa experimental e não experimental. Pesquisa qualitativa e quantitativa. Relatório de pesquisa. Estilo de redação. Referências bibliográficas. Apresentação gráfica. Normas da ABNT.",
+      "bibliografia": {
+        "basica": [
+          "ANDRADE, M.M. Introdução à metodologia do trabalho científico. Atlas, 2005.",
+          "CHAUÍ, M. Convite à filosofia. Ática, 1997.",
+          "FOUREZ, G. A construção das ciências : introdução à filosofia e à ética das ciências. UNESP, 1995."
+        ],
+        "complementar": [
+          "GIDDENS, A.; BECK, U.; LASH, S. Modernização reflexiva. UNESP, 1995.",
+          "KUHN, T.S. As estruturas das revoluções científicas. Perspectiva, 2005.",
+          "MARCONI, M.A. Fundamentos da metodologia científica. Atlas, 2005.",
+          "MORIN, E. Ciência com consciência. Bertrand Brasil, 1998.",
+          "OLIVEIRA, S.L. Tratado de metodologia científica: projetos de pesquisa, TGI, TCC, Monografias, Dissertações e Teses. Pioneira, 1997."
+        ]
+      }
+    },
+    "MSD": {
+      "nome": "Modelagem e Simulação Discreta",
+      "sigla": "MSD",
+      "periodo": 8,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Estatística e Probabilidade para Computação (EPC)",
+        "Organização e Arquitetura de Computadores (OAC)",
+        "Cálculo Numérico (CN)",
+        "Engenharia de Software I (ES-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar discentes para construir sistemas de simulação de filas. Validar e verificar modelos de filas. Avaliar os resultados de simulações. Aplicar estes conhecimentos na simulação de sistemas computacionais.",
+      "ementa": "Introdução à simulação. Simulação discreta. Simulação de sistemas de filas simples. Geração de números aleatórios. Geração e teste de distribuições de probabilidades contínuas e discretas. Verificação e validação de modelos. Análise de resultados de modelos de simulação. Simulação de rede de filas simples. Simulação de sistemas de computação.",
+      "bibliografia": {
+        "basica": [
+          "Law, Averill M. Simulation Modeling and Analysis. 4th ed. New York: McGraw-Hill, 2007. 768p.",
+          "Hines, W. W., Montgomery, D. C., Goldsman, D., Borror, C. M. Probabilidade e Estatística na Engenharia. 4ed. Rio de Janeiro: LTC, 2006. 604p.",
+          "Ross, Sheldon M. Simulation. 5th ed. Singapore: Elsevier, 2013. 310p."
+        ],
+        "complementar": [
+          "Chwif, L.; Medina, A. C. Modelagem e Simulação de Eventos Discretos: Teoria e Aplicações. 4ª edição. São Paulo: Elsevier Brasil, 2014. 320 p.",
+          "Jain, R. The Art of Computer Systems Performance Analysis : Techniques for Experimental Design, Measurement, Simulation, and Modeling. Wiley-Interscience, 1991.",
+          "Artigos técnicos e científicos."
+        ]
+      }
+    },
+    "OAC": {
+      "nome": "Organização e Arquitetura de Computadores",
+      "sigla": "OAC",
+      "periodo": 3,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Eletrônica Digital (ED)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Tem como objetivo geral mostrar a relação entre hardware e software focalizando conceitos que são a base dos atuais computadores e apresentar os paradigmas organizacionais que determinam a capacidade e o desempenho de sistemas de computação.",
+      "ementa": "Unidades lógicas e aritméticas. Barramento de dados e de controle. Hierarquia de memória: cache, interna e externa. Memória virtual. Entrada e saída. Relógio. Ciclo de máquina. Ciclo de instrução. Microprogramas. Instruções que implementam operações, desvio do fluxo de controle e transferência de dados. Conjuntos de instruções: CISC x RISC. Pipeline. Controle de acesso aos dispositivos e resolução de conflitos. Interrupções. Polling. Acesso direto à memória. Evolução da arquitetura dos computadores.",
+      "bibliografia": {
+        "basica": [
+          "HENNESSY, J.L.; PATTERSON, D.A. Organização e Projeto de Computadores. 4a. ed. Campus, 2013.",
+          "STALLINGS, W. Arquitetura e Organização de Computadores. 8a. ed. Pearson Education, 2010."
+        ],
+        "complementar": [
+          "TANENBAUM, A.S. Organização Estruturada de Computadores. Pearson Education, 2013.",
+          "PATTERSON, D.A.; Hennessy, J.L. Arquitetura de Computadores. Uma Abordagem Quantitativa. Campus, 2013."
+        ]
+      }
+    },
+    "PT": {
+      "nome": "Princípios de Telecomunicações",
+      "sigla": "PT",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Análise de Sinais e Sistemas (ASS)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Fornecer conhecimentos fundamentais para a análise dos sistemas de telecomunicações.",
+      "ementa": "Histórico das telecomunicações. Componentes e conceitos básicos dos sistemas de telecomunicações. Técnicas de Modulação: Modulação em Amplitude (AM); Modulação em Frequência (FM); Introdução à Modulação Digital. Comutação, multiplexação, transmissão, infraestrutura e rede. Introdução ao tráfego telefônico. Serviços de telecomunicações: Sistemas de comunicação via rádio; Sistemas de comunicação via satélite; Sistemas de comunicações móveis; Sistemas de comunicações ópticas; Digitalização e convergência de redes; Tecnologias futuras. Orientar a comunidade sobre o futuro na área de telecomunicações e o uso de forma adequada das tecnologias atuais.",
+      "bibliografia": {
+        "basica": [
+          "HAYKIN, S.; MOHER, M. Introdução aos Sistemas de Comunicação. 2a ed. Bookman, 2008.",
+          "LATHI, B.P. Modern Digital and Analog Communication. 2a ed. Oxford, 2009."
+        ],
+        "complementar": [
+          "YOUNG, P.H. Técnicas de Comunicação Eletrônica. 5a ed. Pearson Education, 2006.",
+          "HAYKIN, S. Sistemas de Comunicação: Analógicos e Digitais. 4a ed. Bookman, 2004.",
+          "CARVALHO, R.M. Comunicações Analógicas e Digitais. LTC, 2009.",
+          "RAPPAPORT, T.S. Comunicações Sem Fio: Princípios e Práticas. Pearson Education, 2009.",
+          "ALENCAR, M.S. Telefonia Celular Digital. Érica, 2004."
+        ]
+      }
+    },
+    "POO": {
+      "nome": "Programação Orientada a Objetos",
+      "sigla": "POO",
+      "periodo": 4,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Algoritmo e Programação para Computação (APC)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Fornecer ao aluno o contato e a compreensão do paradigma de programação orientada a objetos.",
+      "ementa": "Conceitos de orientação a objetos. Tipos e classes. Identificação de objetos. Abstrações, generalização, sub-classes e instanciação. Herança. Polimorfismo. Abstração de agregação. Construtores e destrutores. Aplicações dos conceitos em linguagens de programação orientadas a objetos. Técnicas para extração e reconhecimento de objetos e classes do mundo real em elementos de software. Conceitos de orientação a objetos. Tipos e classes. Identificação de objetos. Abstrações, generalização, sub-classes e instanciação. Herança. Polimorfismo. Abstração de agregação. Construtores e destrutores. Aplicações dos conceitos em linguagens de programação orientadas a objetos. Técnicas para extração e reconhecimento de objetos e classes do mundo real em elementos de software. Aplicar os conceitos aprendidos nas disciplinas de Programação Orientada a Objetos com alunos do Ensino Fundamental II do Colégio Rui Barbosa em Juazeiro-BA.",
+      "bibliografia": {
+        "basica": [
+          "KEOGH, J.; GIANNINI, M. OOP Desmistificando Programação Orientada a Objetos. Alta Books, 2005.",
+          "BARNES, K. Programação orientada a objetos com Java: Uma introdução prática usando o BlueJ. 4a ed. Pearson Education, 2004.",
+          "DEITEL, M.D.; DEITEL, P.J. C++ Como Programar. 5a ed. Bookman, 2015."
+        ],
+        "complementar": [
+          "DEITEL, H.M.; DEITEL, P.J. Java: Como Programar. 10a ed. Pearson Education, 2016.",
+          "SAVITCH, W. C++ Absoluto. Prentice-Hall, 2003.",
+          "KOFFMAN, E.B.; WOLFGANG, P.A.T. Objetos, Abstração, Estruturas de Dados e Projeto Usando C++. LTC, 2008.",
+          "BOOCH, G; RUMBAUGH, J.; JACOBSON, I. UML: Guia do Usuário. 2a ed. Elsevier, 2005."
+        ]
+      }
+    },
+    "PA": {
+      "nome": "Programação Avançada",
+      "sigla": "PA",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas Operacionais (SO)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Compreender técnicas avançadas da área de programação, especificamente da linguagem JAVA.",
+      "ementa": "Manipulação de Arquivos; Execução paralela e em rede; Threads; Programação multithread; RMI (Remote Method Invocation). Linguagem utilizada será JAVA.",
+      "bibliografia": {
+        "basica": [
+          "Friesen, Jeff. Java I/O, Nio and Nio. 2. Apress, 2015.",
+          "Goetz, Brian. Java concurrency in practice. Pearson Education, 2006.",
+          "Mak, Sander, and Paul Bakker. Java 9 modularity: patterns and practices for developing maintainable applications. \"O'Reilly Media, Inc.\", 2017."
+        ],
+        "complementar": [
+          "DEITEL, H.M.; DEITEL, P.J. Java: Como Programar. 10a ed. Pearson Education, 2016.",
+          "Harold, Elliotte Rusty. Java network programming. \"O'Reilly Media, Inc.\", 2004.",
+          "Kleppmann, Martin. \"Designing Data-Intensive Applications.\"(2019).",
+          "Martin, Robert C. Clean code: a handbook of agile software craftsmanship. Pearson Education, 2009.",
+          "JAVA TUTORIAL https://docs.oracle.com/javase/tutorial/",
+          "Reilly, David, and Michael Reilly. Java network programming and distributed computing. Addison- Wesley Professional, 2002.",
+          "Horstmann, Cay S. Java SE8 for the Really Impatient: A Short Course on the Basics. Addison- Wesley Professional, 2014.",
+          "Jendrock, Eric, et al. \"Java Platform, Enterprise Edition The Java EE Tutorial, Release 7 E39031- 01.\"(2014).",
+          "Schildt, Herbert. Java: the complete reference. McGraw-Hill Education Group, 2014.",
+          "González, Javier Fernández. Java 9 concurrency cookbook. Packt Publishing Ltd, 2017.",
+          "Pitt, Esmond, and Kathy McNiff. Java. rmi: The remote method invocation guide. Addison- Wesley Longman Publishing Co., Inc., 2001."
+        ]
+      }
+    },
+    "PSO": {
+      "nome": "Projeto de Sistemas Operacionais",
+      "sigla": "PSO",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 15,
+        "pratica": 45,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas Operacionais (SO)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Propiciar aos discentes uma visão prática do desenvolvimento de funcionalidades de sistemas operacionais.",
+      "ementa": "Implementação de módulos de sistemas operacionais: aquisição e compilação de sistemas operacionais pré-existentes; desenvolvimento de boot loader, núcleo de sistema operacional e módulos de gestão de processos, memória, E/S e sistemas de arquivo.",
+      "bibliografia": {
+        "basica": [
+          "Tanenbaum, A. S., Woodhull, A. S. (2009). Operating Systems: Design and Implementation. Itália: Pearson/Prentice Hall.",
+          "Helin, E.; Renberg, A. (2015). The Little Book about OS Development.",
+          "Yi, K. (2020). A Little Book on Custom OS Development from Scratch. (n.p.): Lulu.com.",
+          "Newcomb, A. (2019). Linux para Makers: Entenda o sistema operacional que executa no Raspberry Pi e em outros computadores de placa única. Brasil: Novatec Editora."
+        ],
+        "complementar": [
+          "Uresh, Vahalia. \"UNIX Internals: The New Frontiers.\"(2005).",
+          "Maziero, C. Sistemas Operacionais: Conceitos e Mecanismos. Editora da UFPR, 2019. 456 p. ISBN 978-85-7335-340-2.",
+          "Stallings, W. (2012). Operating Systems: Internals and Design Principles, 7th, Pearson. ISBN-10: 013230998X, ISBN-13: 9780132309981"
+        ]
+      }
+    },
+    "RC": {
+      "nome": "Redes de Computadores",
+      "sigla": "RC",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 0,
+        "extensao": 15
+      },
+      "preRequisitos": [
+        "Organização e Arquitetura de Computadores (OAC)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Apresentar os conceitos fundamentais de redes de computadores e entender o funcionamento dos protocolos de rede e suas principais características.",
+      "ementa": "Redes de computadores e a Internet. Camada de aplicação: HTTP, FTP, DNS, TCP, UDP. Camada de transporte: multiplexação e demultiplexação, confiabilidade da comunicação e controle de congestionamento. A camada de rede: protocolo IP e algoritmos de roteamento. A camada de enlace e redes locais: detecção e correção de erros, protocolo Ethernet e PPP. Introdução à redes sem fio e redes móveis.",
+      "bibliografia": {
+        "basica": [
+          "KUROSE, J.F.; ROSS, K.W. Redes de Computadores e a Internet : Uma Abordagem Top-Down. 6a ed. Pearson Education, 2014."
+        ],
+        "complementar": [
+          "Tanenbaum, Andrew S. e J. Wetherall, David. Redes de Computadores. 5a Ed. Pearson Education, 2011."
+        ]
+      }
+    },
+    "SC-I": {
+      "nome": "Sistemas de Controle I",
+      "sigla": "SC-I",
+      "periodo": 7,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Análise de Sinais e Sistemas (ASS)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar o aluno nos conhecimentos básicos da teoria de controle.",
+      "ementa": "Introdução aos Sistemas de Controle. Modelagem no domínio da frequência. Modelagem no domínio do tempo. Resposta no tempo. Redução de múltiplos subsistemas. Estabilidade. Erro em estado estacionário. Técnicas do lugar das raízes. Projeto via lugar das raízes. Técnicas de resposta em frequência. Projeto via resposta em freqüência. Projeto via espaço de estados.",
+      "bibliografia": {
+        "basica": [
+          "NISE, N. S. Engenharia de Sistemas de Controle, 6ª ed, LTC, 2012. 760 p. ISBN 9788521621355.",
+          "OGATA, K. Engenharia de Controle Moderno, 5ª ed, Pearson Education, 2011. 824 p. ISBN 9788576058106.",
+          "DORF, R.C., BISHOP, R.H. Sistemas de Controle Modernos, 12ª ed, LTC, 2013. 838 p. ISBN 9788521619956."
+        ],
+        "complementar": [
+          "CASTRUCCI, P.L., BITTAR, A., SALES, R.M. Controle Automático. 1ª ed. LTC, 2011. 492 p. ISBN: 9788521617860.",
+          "FRANKLIN, G. F.; POWELL, J. D.; EMAMI-NAEINI, A. Sistemas de controle para engenharia. 6ª ed. Porto Alegre: Bookman, 2013. 702p. ISBN: 9788582600672.",
+          "DISTEFANO III, J.J., STUBBERUD, A.R., WILLIAMS, I.J. Sistemas de Controle. 2ª ed. Porto Alegre: Bookman, 2014. 512p. (Coleção Schaum). ISBN: 9788582602331",
+          "MAYA,P.A., LEONARDI, F. Controle Essencial. 2ª ed, Pearson Education, 2014. ISBN 9788543002415"
+        ]
+      }
+    },
+    "SC-II": {
+      "nome": "Sistemas de Controle II",
+      "sigla": "SC-II",
+      "periodo": 8,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas de Controle I (SC-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os alunos para o desenvolvimento e implementação de projetos de sistemas de controle digital.",
+      "ementa": "Introdução aos Sistemas (lineares, invariantes no tempo e discretos) de Controle Digitais. Análise de Sistemas Discretos (Transformada Z e modelo em Espaço de Estados de Sistemas Discretos). Sistemas de Dados Amostrados (efeito da amostragem em sinais contínuos). Equivalentes Discretos (aos sistemas contínuos, processo denominado emulação). Projeto usando técnicas de transformação (projeto por emulação, pelo lugar das raízes e pela resposta em frequência). Projeto usando métodos de Espaço de Estados. Identificação de sistemas pelo método dos mínimos quadrados.",
+      "bibliografia": {
+        "basica": [
+          "PHILLIPS,C.L, NAGLE, T., CHAKRABORTTY, A. Digital Control Systems Analysis & Design. 4ª ed. Pearson. 2015. 528 p. ISBN-13: 9781292061221.",
+          "NISE, N. S. Engenharia de Sistemas de Controle, 6ª ed, LTC, 2012. 760 p. ISBN 9788521621355.",
+          "CASTRUCCI, P.L., BITTAR, A., SALES, R.M. Controle Automático. 1ª ed. LTC, 2011. 492 p. ISBN: 9788521617860."
+        ],
+        "complementar": [
+          "IBRAHIM, D. Microcontroller Based Applied Digital Control. 1ª ed. Wiley. 2006. 324 p. ISBN-13: 978-0470863350.",
+          "HEMERLY, E.M. Controle por Computador de Sistemas Dinâmicos. Editora Edgard Blacher Ltda., 2000.",
+          "STEVAN, S.L., SILVA,R.A. Automação e Instrumentação Industrial com Arduino ? Teoria e Projetos. 1ª ed. Editora Erica/Saraiva. 2015. 296 p. ISBN 9788536514789.",
+          "DISTEFANO III, J.J., STUBBERUD, A.R., WILLIAMS, I.J. Sistemas de Controle . 2. ed. Porto Alegre: Bookman, 2014. 512p. (Coleção Schaum). ISBN: 9788582602331.",
+          "ELLIS, G. Control System Design Guide, Fourth Edition: Using Your Computer to Understand and Diagnose Feedback Controllers. 4ª ed. Butterworth-Heinemann. 2012. 520 p. ISBN-13: 978- 0128102411."
+        ]
+      }
+    },
+    "STR": {
+      "nome": "Sistema de Tempo Real",
+      "sigla": "STR",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas Microcontrolados (SM)",
+        "Sistemas Operacionais (SO)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar o aluno para entender os principais conceitos relacionados aos sistemas de tempo real, bem como desenvolver habilidades para projetar e implementar sistemas que tenham como principal característica restrições temporais.",
+      "ementa": "Definição e classificação de sistemas de tempo real. Escalonamento por prioridades fixas e dinâmicas. Escalonamento de tarefas aperiódicas e esporádicas. Protocolos de controle de acesso à recursos. Comunicação em tempo real. Infraestrutura de execução para aplicações de tempo-real. Metodologia e ferramentas para desenvolvimento de sistemas de tempo-real. Projeto de sistemas em tempo real.",
+      "bibliografia": {
+        "basica": [
+          "SHAW, A.C. Sistemas e Software de Tempo real. Bookman, 2003",
+          "LIU, J.S.W. Real-Time Systems. Pearson Education, 2000.",
+          "CHENG, A. Real-time Systems : Scheduling, Analysis,and Verification. John Wiley & Sons, 2002"
+        ],
+        "complementar": [
+          "BRUNO, E.J.; BOLLELLA, G. Real-Time Java Programming : With Java RTS. Pearson Education, 2009.",
+          "SILBERSCHATZ, A.; GALVIN, P.B.; GAGNE, G. Sistemas Operacionais com Java. 7a ed. Campus, 2008.",
+          "Artigos técnicos e científicos."
+        ]
+      }
+    },
+    "SD-I": {
+      "nome": "Sistemas Distribuídos I",
+      "sigla": "SD-I",
+      "periodo": 6,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Rede de Computadores (RC)",
+        "Sistemas Operacionais (SO)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Habilitar o aluno a reconhecer as principais características e algoritmos em um sistema distribuído bem como projetar e desenvolver sistemas computacionais de natureza distribuída.",
+      "ementa": "Conceitos e características de sistemas distribuídos; processos em sistemas distribuídos; comunicação entre processos distribuídos: sockets, chamada remota de procedimento e invocação remota de método, concorrência e sincronização de processos em sistemas distribuídos; comunicação direta e indireta, redes peer-to-peer; sistemas de arquivos distribuídos; estudos de caso de sistemas distribuídos.",
+      "bibliografia": {
+        "basica": [
+          "TANENBAUM, A.; VAN STEEN, M. (2016). Distributed Systems: Principles and Paradigms, 2th, CreateSpace Independent Publishing Platform. ISBN-10: 153028175X. ISBN-13: 978-1530281756.",
+          "COULOURIS, G. (2011). Distributed Systems: Concepts and Design, 5th, Pearson. ISBN-10:",
+          "ISBN-13: 978-0132143011."
+        ],
+        "complementar": [
+          "TANENBAUM, A.; BOS, H. (2016). Sistemas Operacionais Modernos, 4ª Ed, Person Brasil. ISBN: 8543005671"
+        ]
+      }
+    },
+    "SD-II": {
+      "nome": "Sistemas Distribuídos II",
+      "sigla": "SD-II",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas Distribuídos I (SD-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Propiciar aos discentes a compreensão de conceitos avançados sobre sistemas distribuídos, tecnologias de processamento de dados em larga escala (Big Data), técnicas de processamento em cluster, soluções e serviços de computação nas nuvens e tecnologias voltadas para a criação de redes de livro-razão distribuídas (DLTs).",
+      "ementa": "Computação em cluster; Computação nas nuvens; Processamento de grandes volumes de dados; Redes de livro-razão distribuído.",
+      "bibliografia": {
+        "basica": [
+          "CHAMBERS, Bill; ZAHARIA, Matei. Spark: The definitive guide: Big data processing made simple. O'Reilly Media, Inc., 2018;",
+          "HEYNEN, M (2016). Cluster Computing: Distributed Computing Architecture, 1st Edition. CreateSpace Independent Publishing Platform. ISBN-10: 1541018567, ISBN-13: 978-1541018563;",
+          "JACKSON, Kevin L.; GOESSLING, Scott. Architecting Cloud Computing Solutions: Build cloud strategies that align technology and economics while effectively managing risk. Packt Publishing Ltd, 2018;",
+          "LIPTON, Alexander; TRECCANI, Adrien. Blockchain and distributed ledgers: Mathematics, technology, and economics. World Scientific, 2021."
+        ],
+        "complementar": [
+          "JARVIS, Alka; JOHNSON, Jose; ANANAD, Prakash. Successful Management of Cloud Computing and DevOps. Quality Press, 2022.",
+          "Bashir, I. (2020). Mastering Blockchain - Third Edition: A Deep Dive Into Distributed Ledgers, Consensus Protocols, Smart Contracts, DApps, Cryptocurrencies, Ethereum, and More. Reino Unido: Packt Publishing."
+        ]
+      }
+    },
+    "SE": {
+      "nome": "Sistemas Embarcados",
+      "sigla": "SE",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistemas Microcontrolados (SM)",
+        "Sistemas Operacionais (SO)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Propiciar a compreensão de sistema embarcado como um dispositivo que possui um computador programável, mas não é um computador de propósito geral. E assim evidenciar a aplicação de sistemas embarcados em vários dispositivos utilizados nas atividades humanas. Ao término da disciplina, o aluno deverá possuir conhecimentos teóricos e práticos para o desenvolvimento de soluções em software e hardware baseadas em sistemas embarcados.",
+      "ementa": "Definições e aplicações. Restrições temporais, de memória, de capacidade de processamento e de consumo de energia. Metodologias e ferramentas para desenvolvimento de sistemas embarcados. Projeto de sistemas embarcados.",
+      "bibliografia": {
+        "basica": [
+          "WOLF, W. Computers as Components: Principles of Embedded Computing System Design. 2a ed. Morgan Kaufmann, 2008.",
+          "NOERGAARD, T. Embedded Systems Architecture: A Comprehensive Guide for Engineers and Programmers. Elsevier, 2005."
+        ],
+        "complementar": [
+          "GANSSLE, J. The Art of Designing Embedded Systems. 2a ed. Newnes, 2008.",
+          "BERGER, A.S. Embedded Systems Design: An Introduction to Processes, Tools and Techniques. CMP Books, 2001.",
+          "SLOSS, A.N.; SYMES, D.; WRIGHT, C. ARM System Developer's Guide: Designing and Optimizing Software. Elsevier, 2004.",
+          "Artigos técnicos e científicos."
+        ]
+      }
+    },
+    "SM": {
+      "nome": "Sistemas Microcontrolados",
+      "sigla": "SM",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Algoritmo e Programação para Computação (APC)",
+        "Organização e Arquitetura de Computadores (OAC)",
+        "Eletrônica Analógica (EA)",
+        "Laboratório de Eletrônica Analógica (LEA)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Apresentar ao aluno conhecimentos teóricos e práticos para realizar a análise e projeto de sistemas microcontrolados. Assim, ao término da disciplina, o aluno deverá possuir as habilidades necessárias para o desenvolvimento de soluções personalizadas e de baixo custo baseadas em sistemas microcontrolados.",
+      "ementa": "Arquitetura de microcontroladores e de sistemas microcontrolados. Dispositivos periféricos: acesso e controle. Programação de sistemas microcontrolados usando linguagens de programação. Experimentos com sistemas microcontrolados.",
+      "bibliografia": {
+        "basica": [
+          "SILVA, R.A. Programando Microcontroladores Pic: Linguagem C. Pearson Education, 2008.",
+          "ZANCO, W.S. Microcontroladores Pic: Técnicas de software e hardware para projetos de circuitos eletrônicos. 2a ed. Érica, 2008."
+        ],
+        "complementar": [
+          "ORDONEZ, E.D.M.; PENTEADO, C.G.; DA SILVA, A.C.R. Microcontroladores e FPGAs: Aplicações em Automação. 1a ed. Novatec, 2005.",
+          "BREY, B.B. Applying PIC18 Microcontrollers : Architecture, Programming, and Interfacing using C and Assembly. Pearson Education, 2008",
+          "IBRAHIM, D. PICBASIC Projects : 30 Projects using PICBASIC and PICBASIC PRO. Elsevier, 2006.",
+          "Datasheets e manuais do microcontrolador."
+        ]
+      }
+    },
+    "SO": {
+      "nome": "Sistemas Operacionais",
+      "sigla": "SO",
+      "periodo": 5,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Organização e Arquitetura de Computadores (OAC)",
+        "Algoritmo e Estrutura de Dados (AED)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Propiciar aos discentes a compreensão de conceitos avançados sobre sistemas operacionais, proporcionando conhecimento abrangente sobre seu funcionamento interno, algoritmos, técnicas e princípios arquiteturais e de funcionamento.",
+      "ementa": "Histórico e evolução dos sistemas operacionais, arquitetura de sistemas operacionais, conceitos e sincronização de processos, prevenção de deadlocks, escalonamento de CPU, gerenciamento de memória, gerenciamento de hardware de entrada e saída, sistemas de arquivo, virtualização e estudos de caso.",
+      "bibliografia": {
+        "basica": [
+          "TANENBAUM, A.; BOS, H. (2016). Sistemas Operacionais Modernos, 4ª Ed, Person Brasil. ISBN: 8543005671",
+          "SILBERSCHATZ, A. (2015). Fundamentos de Sistemas Operacionais, 9ª Ed, LTC. ISBN: 9788521629399"
+        ],
+        "complementar": [
+          "ANN, M.; FLYNN, I. M. (2017). Understanding Operation Systems, 8th, Cengage Learning. ISBN: 1305674251."
+        ]
+      }
+    },
+    "TC": {
+      "nome": "Teoria da Computação",
+      "sigla": "TC",
+      "periodo": 8,
+      "optativa": false,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 60,
+        "pratica": 0,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Linguagens Formais e Autômatos (LFA)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Apresentar e explorar, através da matemática, a representação de sistemas computacionais, os limites daquilo que pode ser computado e os custos associados às computações.",
+      "ementa": "Programas, máquinas, computações e funções computadas. Equivalência entre máquinas e programas. Modelos de computação baseados em máquinas e em funções recursivas. Máquinas de Turing Universais. Tese de Church-Turing. Decidibilidade. Redutibilidade. Complexidade. Principais classes de complexidade no tempo.",
+      "bibliografia": {
+        "basica": [
+          "DIVÉRIO, T.A.; MENEZES, P.B. Teoria da computação : máquinas universais e computabilidade. 2ª ed. (totalmente revisada). Bookman, 2008.",
+          "SIPSER, M. Introdução à teoria da computação. 2ª ed. Cengage Learning, 2007.",
+          "HOPCROFT, J.E.; MOTWANI, R.; ULLMAN, J.D. Introduction to Automata Theory, Languages and Computation. 3 ª ed. Pearson Education, 2007."
+        ],
+        "complementar": [
+          "DA SILVA, F.S.C.; DE MELO, A.C.V. Modelos clássicos de computação. Cengage Learning, 2006.",
+          "LEWIS, H.R.; PAPADIMITRIOU, C.H. Elementos de teoria da computação. 2ª ed. Bookman, 2004."
+        ]
+      }
+    },
+    "VVTS": {
+      "nome": "Verificação, Validação e Teste de Software",
+      "sigla": "VVTS",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 30,
+        "pratica": 30,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Engenharia de Software I (ES-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Introduzir os conceitos básicos de Validação e Verificação de Software ao longo do processo de Desenvolvimento. Introduzir também os conceitos de Técnicas de Teste de software.",
+      "ementa": "Estudar os conceitos e práticas de Validação, Verificação de Software (Revisão formal, Especificação Formal). Inspeção de Software. Técnicas de Teste de Software (Funcional, Estrutural e Baseada em Erros). Exemplificar e praticar os conceitos de Teste.",
+      "bibliografia": {
+        "basica": [
+          "SOMMERVILLE, Ian. Engenharia de Software. 9ª ed. São Paulo: Addison-Wesley, 2011.",
+          "PRESSMAN, Roger S. Engenharia de Software. 6ª ed. São Paulo: Makron Books, 2006."
+        ],
+        "complementar": []
+      }
+    },
+    "R-I": {
+      "nome": "Robótica I",
+      "sigla": "R-I",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Estatística e Probabilidade para Computação (EPC)",
+        "Programação Orientada a Objetos (POO)",
+        "Cálculo Numérico (CN)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os alunos para o desenvolvimento, implementação e programação de robôs móveis autônomos.",
+      "ementa": "Introdução aos robôs móveis autônomos. Tipos de locomoção dos robôs móveis. Cinemática do robô móvel. Sensores para robótica móvel. Fundamentos de processamento de imagem e visão computacional. Reconhecimento de Lugares. Arquiteturas de Controle. Localização. Mapeamento. Localização e Mapeamento Simultâneos. Planejamento de Rotas. Desvio de Obstáculos.",
+      "bibliografia": {
+        "basica": [
+          "SIEGWART, R., NOURBAKHSH,I.R., SCARAMUZZA,D. Introduction to Autonomous Mobile Robots. 2ª ed. MIT Press. 2011. 453 p. ISBN: 9780262015356.",
+          "CORKE, P. Robotics, vision and control: fundamental algorithms in MATLAB. 2ª ed. Springer.",
+          "693 p. ISBN-13: 978-3319544120.",
+          "ROMERO, R.A.F. Robótica Móvel. 1ª ed. LTC. 2014. 316 p. ISBN: 9788521623038."
+        ],
+        "complementar": [
+          "MATARIC, M.J. Introdução à Robótica. 1ª ed. Blucher/Editora da UNESP. 2014. 368 p. ISBN: 9788521208532.",
+          "GERKEY, B., SMART, W., QUIGLEY, M. Programming robots with ROS. 1ª ed. O'Relly Media.",
+          "432 p. ISBN-13: 978-1449323899.",
+          "GRIMMETT, R. Raspberry PI Robotics Projects. 2ª ed. Packt Publishing. 2015. 320 p. ISBN-13: 978-1785280146.",
+          "STEVAN, S.L., SILVA,R.A. Automação e Instrumentação Industrial com Arduino - Teoria e Projetos. 1ª ed. Editora Erica/Saraiva. 2015. 296 p. ISBN: 9788536514789."
+        ]
+      }
+    },
+    "R-II": {
+      "nome": "Robótica II",
+      "sigla": "R-II",
+      "periodo": null,
+      "optativa": true,
+      "creditos": 4,
+      "cargaHoraria": {
+        "teorica": 45,
+        "pratica": 15,
+        "extensao": 0
+      },
+      "preRequisitos": [
+        "Sistema de Controle I (SC-I)"
+      ],
+      "coRequisitos": [],
+      "objetivos": "Capacitar os alunos para o desenvolvimento, implementação, e programação de manipuladores robóticos.",
+      "ementa": "Introdução aos manipuladores robóticos. Terminologia e definições gerais. Transformações espaciais. Cinemática direta. Cinemática inversa. Modelo cinemático diferencial. Modelagem dinâmica. Geração de trajetória. Controle do movimento e força. Programação de robôs manipuladores.",
+      "bibliografia": {
+        "basica": [
+          "CRAIG, J.J. Robótica. 3ª ed. Pearson. 2013. 392 p. ISBN-13: 978-8581431284",
+          "NIKU, S.B. Introdução à Robótica: Análise, Controle, Aplicações. 2ª ed. LTC. 2013. 404 p. ISBN-13: 978-8521622376",
+          "CORKE, P. Robotics, vision and control: fundamental algorithms in MATLAB. 2ª ed. Springer.",
+          "693 p. ISBN-13: 978-3319544120."
+        ],
+        "complementar": [
+          "SPONG, M.W., HUTCHINSON, S., VIDYASAGAR, M. Robot Modeling and Control. 1ª ed. Wiley. 2006. 478 p. ISBN-13: 978-0471649908.",
+          "PIRES , J.N. Industrial Robots Programming ? Building Applications for the Factories of the Future. 1ª ed. Springer. 2007. 282 p. ISBN 978-1-4419-3608-0.",
+          "COLESTOCK, H. Industrial Robotics. 1ª ed. McGraw-Hill/TAB Electronics. 2005. 212 p. ISBN- 13: 978-0071440523.",
+          "ROSARIO, J.M. Princípios de Mecatrônica. 1ª ed. Pearson Education/Prentice Hall. 2004. 368 p. ISBN13: 9788576050100.",
+          "KHALIL, Wisama; DOMBRE, Etienne. Modeling, identification and control of robots. Butterworth-Heinemann, 2004."
+        ]
+      }
+    }
+  }
+}

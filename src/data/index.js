@@ -1,15 +1,42 @@
-import ambiental from './json/ambiental.json';
-import civil from './json/civil.json';
-import computation from './json/computacao.json';
-import eletrica from './json/eletrica.json';
-import mecanica from './json/mecanica.json';
-import producao from './json/producao.json';
+// Dados dos cursos, organizados por campus, curso e PPC:
+//   cursos/<campus>/<curso>/<ppc>/grade.json      disciplinas, semestres e requisitos
+//   cursos/<campus>/<curso>/<ppc>/ementario.json  objetivos, ementa, bibliografia...
+//   cursos/<campus>/<curso>/<ppc>/optativas.json  disciplinas optativas, por trilha
+// Formato e como adicionar um curso: src/data/cursos/README.md
 
-import artes_visuais from './json/artes_visuais.json';
-import ciencias_sociais from './json/ciencias_sociais.json';
-import computation1 from './json/computacao-novo-PPC.json';
-import ementarioComputacao from './json/computacao-novo-PPC-ementario.json';
-import medicina_veterinaria from './json/medicina_veterinaria.json';
+// Campus Juazeiro
+import ambientalPpc1 from './cursos/juazeiro/engenharia-agricola-e-ambiental/ppc-i/grade.json';
+import ambientalPpc1Ementario from './cursos/juazeiro/engenharia-agricola-e-ambiental/ppc-i/ementario.json';
+import ambientalPpc1Optativas from './cursos/juazeiro/engenharia-agricola-e-ambiental/ppc-i/optativas.json';
+import civilPpc1 from './cursos/juazeiro/engenharia-civil/ppc-i/grade.json';
+import civilPpc1Ementario from './cursos/juazeiro/engenharia-civil/ppc-i/ementario.json';
+import civilPpc1Optativas from './cursos/juazeiro/engenharia-civil/ppc-i/optativas.json';
+import computacaoPpc3 from './cursos/juazeiro/engenharia-de-computacao/ppc-iii/grade.json';
+import computacaoPpc3Ementario from './cursos/juazeiro/engenharia-de-computacao/ppc-iii/ementario.json';
+import computacaoPpc3Optativas from './cursos/juazeiro/engenharia-de-computacao/ppc-iii/optativas.json';
+import computacaoPpc4 from './cursos/juazeiro/engenharia-de-computacao/ppc-iv/grade.json';
+import computacaoPpc4Ementario from './cursos/juazeiro/engenharia-de-computacao/ppc-iv/ementario.json';
+import computacaoPpc4Optativas from './cursos/juazeiro/engenharia-de-computacao/ppc-iv/optativas.json';
+import eletricaPpc1 from './cursos/juazeiro/engenharia-eletrica/ppc-i/grade.json';
+import eletricaPpc1Ementario from './cursos/juazeiro/engenharia-eletrica/ppc-i/ementario.json';
+import eletricaPpc1Optativas from './cursos/juazeiro/engenharia-eletrica/ppc-i/optativas.json';
+import mecanicaPpc1 from './cursos/juazeiro/engenharia-mecanica/ppc-i/grade.json';
+import mecanicaPpc1Ementario from './cursos/juazeiro/engenharia-mecanica/ppc-i/ementario.json';
+import mecanicaPpc1Optativas from './cursos/juazeiro/engenharia-mecanica/ppc-i/optativas.json';
+import producaoPpc1 from './cursos/juazeiro/engenharia-de-producao/ppc-i/grade.json';
+import producaoPpc1Ementario from './cursos/juazeiro/engenharia-de-producao/ppc-i/ementario.json';
+import producaoPpc1Optativas from './cursos/juazeiro/engenharia-de-producao/ppc-i/optativas.json';
+import artesVisuaisPpc1 from './cursos/juazeiro/artes-visuais/ppc-i/grade.json';
+import artesVisuaisPpc1Ementario from './cursos/juazeiro/artes-visuais/ppc-i/ementario.json';
+import artesVisuaisPpc1Optativas from './cursos/juazeiro/artes-visuais/ppc-i/optativas.json';
+import cienciasSociaisPpc1 from './cursos/juazeiro/ciencias-sociais/ppc-i/grade.json';
+import cienciasSociaisPpc1Ementario from './cursos/juazeiro/ciencias-sociais/ppc-i/ementario.json';
+import cienciasSociaisPpc1Optativas from './cursos/juazeiro/ciencias-sociais/ppc-i/optativas.json';
+
+// Campus Ciências Agrárias
+import veterinariaPpc1 from './cursos/ciencias-agrarias/medicina-veterinaria/ppc-i/grade.json';
+import veterinariaPpc1Ementario from './cursos/ciencias-agrarias/medicina-veterinaria/ppc-i/ementario.json';
+import veterinariaPpc1Optativas from './cursos/ciencias-agrarias/medicina-veterinaria/ppc-i/optativas.json';
 
 function countWorkTime(course) {
     let workTime = 0;
@@ -25,42 +52,34 @@ function countWorkTime(course) {
     return workTime;
 }
  
-// extras (opcionais):
-//   showDetails: mostra a carga horária nos cards e abre as informações da
-//                disciplina com o botão direito
-//   ementario:   dados do PPC por sigla da disciplina (objetivos, ementa, bibliografia...)
-//   source:      de onde vieram os dados do ementário
-function makeCourse(data, ppc, extras = {}) {
+function makeCourse(data, ppc, ementario, optativas) {
     return {
-        ...extras,
         name: `${data.name} (${ppc})`,
         ppc,
         semesters: data.semesters,
         components: data.components,
         workTime: countWorkTime(data),
+        ementario,
+        optativas,
     };
 }
 
 // As chaves são os ids das rotas (/course/:id) e do progresso salvo no navegador:
 // não renumerar.
 const courses = {
-    1: makeCourse(ambiental, 'PPC I'),
-    2: makeCourse(civil, 'PPC I'),
-    3: makeCourse(computation, 'PPC III', { showDetails: true }),
-    4: makeCourse(eletrica, 'PPC I'),
-    5: makeCourse(mecanica, 'PPC I'),
-    6: makeCourse(producao, 'PPC I'),
-    7: makeCourse(artes_visuais, 'PPC I'),
-    8: makeCourse(ciencias_sociais, 'PPC I'),
-    9: makeCourse(computation1, 'PPC IV', {
-        showDetails: true,
-        ementario: ementarioComputacao,
-        source: {
-            label: 'PPC de Engenharia de Computação (CECOMP, 12/03/2026), seção 4.3 Ementário',
-            url: 'https://cecomp.univasf.edu.br/index.php/projeto-pedagogico-ppc/',
-        },
-    }),
-    10: makeCourse(medicina_veterinaria, 'PPC I'),
+    // Campus Juazeiro
+    1: makeCourse(ambientalPpc1, 'PPC I', ambientalPpc1Ementario, ambientalPpc1Optativas),
+    2: makeCourse(civilPpc1, 'PPC I', civilPpc1Ementario, civilPpc1Optativas),
+    3: makeCourse(computacaoPpc3, 'PPC III', computacaoPpc3Ementario, computacaoPpc3Optativas),
+    4: makeCourse(eletricaPpc1, 'PPC I', eletricaPpc1Ementario, eletricaPpc1Optativas),
+    5: makeCourse(mecanicaPpc1, 'PPC I', mecanicaPpc1Ementario, mecanicaPpc1Optativas),
+    6: makeCourse(producaoPpc1, 'PPC I', producaoPpc1Ementario, producaoPpc1Optativas),
+    7: makeCourse(artesVisuaisPpc1, 'PPC I', artesVisuaisPpc1Ementario, artesVisuaisPpc1Optativas),
+    8: makeCourse(cienciasSociaisPpc1, 'PPC I', cienciasSociaisPpc1Ementario, cienciasSociaisPpc1Optativas),
+    9: makeCourse(computacaoPpc4, 'PPC IV', computacaoPpc4Ementario, computacaoPpc4Optativas),
+
+    // Campus Ciências Agrárias
+    10: makeCourse(veterinariaPpc1, 'PPC I', veterinariaPpc1Ementario, veterinariaPpc1Optativas),
 }
 
 export { courses }

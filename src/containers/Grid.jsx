@@ -24,7 +24,6 @@ export default function Grid({id, course, updateProgress, progress}) {
     const [succeedCourses, setSucceedCourses] = useState(recoverSucceed(id, components, semesters)); 
     // disciplina cujas informações estão abertas (botão direito no card)
     const [infoSubject, setInfoSubject] = useState(null);
-    const showDetails = Boolean(course.showDetails);
     
 
 
@@ -166,8 +165,8 @@ export default function Grid({id, course, updateProgress, progress}) {
                             onChange={(state, course) => handleToChange(state, course)}
                             status={succeedCourses[course.period][course.id]}
                             ref={referece => references.current.set(course.name, referece)}
-                            showWorkload={showDetails}
-                            onInfo={showDetails ? setInfoSubject : undefined}
+                            showWorkload
+                            onInfo={setInfoSubject}
                         />
                     )} 
                 </div>

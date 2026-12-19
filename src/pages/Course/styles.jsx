@@ -4,10 +4,15 @@ export const ContainerGrid = styled.div`
     padding-left: 10px;
     padding-right: 10px;
 
-    bottom: 40px;
-
     width: 100vw;
-    height: calc(100vh - 64px - 35px - 40px);
+    /* ocupa o espaço que sobra na página (o pai é uma coluna flex de 100vh), em vez de
+       uma altura calculada à mão: assim a grade se ajusta quando há elementos extras
+       acima dela (ex.: botões "Montar minha grade" / "Disciplinas optativas") */
+    flex: 1 1 0;
+    min-height: 0;
+    /* espaço do rodapé, que é fixo na tela */
+    margin-bottom: 40px;
+    box-sizing: border-box;
     overflow-x: auto;
     overflow-y: auto;
     

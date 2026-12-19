@@ -1,0 +1,188 @@
+{
+  "descricao": "É preciso cursar 240 h em optativas, ou seja, 4 disciplinas de 60 h de qualquer trilha, de preferência no 8º e no 9º semestres. Não é obrigatório seguir uma única trilha.",
+  "grupos": [
+    {
+      "nome": "Sistemas Computacionais",
+      "descricao": "Projeto e arquitetura de sistemas computacionais, envolvendo hardware e software dedicado e distribuído, em particular sistemas embarcados e dispositivos móveis.",
+      "disciplinas": [
+        {
+          "name": "Sistemas Embarcados",
+          "sigla": "SE",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas Microcontrolados (SM)",
+            "Sistemas Operacionais (SO)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Sistemas de Tempo Real",
+          "sigla": "STR",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas Microcontrolados (SM)",
+            "Sistemas Operacionais (SO)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Elementos de Criptografia e Segurança",
+          "sigla": "ECS",
+          "workload": 60,
+          "preRequisitos": [
+            "Algoritmo e Programação para Computação (APC)"
+          ],
+          "coRequisitos": [
+            "Redes de Computadores (RC)"
+          ]
+        },
+        {
+          "name": "Sistemas Distribuídos II",
+          "sigla": "SD-II",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas Distribuídos I (SD-I)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Projeto de Sistemas Operacionais",
+          "sigla": "PSO",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas Operacionais (SO)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Tópicos Avançados em Sistemas Computacionais",
+          "sigla": "TASC",
+          "workload": 60,
+          "preRequisitos": [],
+          "coRequisitos": []
+        }
+      ]
+    },
+    {
+      "nome": "Controle, Automação e Robótica",
+      "descricao": "Processos automatizados de produção, automação industrial, redes industriais e sistemas robóticos aplicados à manufatura.",
+      "disciplinas": [
+        {
+          "name": "Automação Industrial",
+          "sigla": "AI",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas de Controle I (SC-I)",
+            "Instrumentação Eletrônica (IE)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Robótica I",
+          "sigla": "R-I",
+          "workload": 60,
+          "preRequisitos": [
+            "Estatística e Probabilidade para Computação (EPC)",
+            "Programação Orientada a Objetos (POO)",
+            "Cálculo Numérico (CN)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Robótica II",
+          "sigla": "R-II",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas de Controle I (SC-I)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Aprendizado Profundo",
+          "sigla": "AP",
+          "workload": 60,
+          "preRequisitos": [
+            "Inteligência Artificial (IA)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Tópicos Avançados em Automação",
+          "sigla": "TAA",
+          "workload": 60,
+          "preRequisitos": [],
+          "coRequisitos": []
+        },
+        {
+          "name": "Língua Brasileira de Sinais",
+          "sigla": "LIBRAS",
+          "workload": 60,
+          "preRequisitos": [
+            "Comunicação e Expressão (CEXP)"
+          ],
+          "coRequisitos": []
+        }
+      ]
+    },
+    {
+      "nome": "Engenharia de Software",
+      "descricao": "Processos e metodologias de desenvolvimento de software: análise, especificação, projeto e implementação de sistemas baseados em software.",
+      "disciplinas": [
+        {
+          "name": "Engenharia de Software III",
+          "sigla": "ES-III",
+          "workload": 60,
+          "preRequisitos": [
+            "Engenharia de Software I (ES-I)",
+            "Banco de Dados I (BD-I)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Verificação, Validação e Teste de Software",
+          "sigla": "VVTS",
+          "workload": 60,
+          "preRequisitos": [
+            "Engenharia de Software I (ES-I)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Fábrica de Software",
+          "sigla": "FS",
+          "workload": 60,
+          "preRequisitos": [
+            "Engenharia de Software II (ES-II)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Banco de Dados Avançados",
+          "sigla": "BDA",
+          "workload": 60,
+          "preRequisitos": [
+            "Banco de Dados II (BD-II)",
+            "Engenharia de Software II (ES-II)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Programação Avançada",
+          "sigla": "PA",
+          "workload": 60,
+          "preRequisitos": [
+            "Sistemas Operacionais (SO)"
+          ],
+          "coRequisitos": []
+        },
+        {
+          "name": "Tópicos Avançados em Engenharia de Software",
+          "sigla": "TAES",
+          "workload": 60,
+          "preRequisitos": [],
+          "coRequisitos": []
+        }
+      ]
+    }
+  ]
+}

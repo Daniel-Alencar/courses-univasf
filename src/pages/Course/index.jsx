@@ -6,6 +6,7 @@ import Header from '../../components/Header';
 import Grid from '../../containers/Grid';
 import Footer from '../../components/Footer'
 import MontarGrade from '../../components/MontarGrade';
+import Optativas from '../../components/Optativas';
 import { ContainerGrid } from './styles';
 import { useHistory } from "react-router";
 
@@ -16,7 +17,7 @@ const useStyles = makeStyles((theme, id) => {
     return ({
         root: {
             width: '100%',
-            minHeight: '100vh',
+            height: '100vh',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'flex-start',
@@ -73,7 +74,10 @@ export default function Course({paletteType, setPaletteType}) {
                 value={progress} 
                 id={id} 
             />
-            <MontarGrade id={id} />
+            <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: 8 }}>
+                <MontarGrade id={id} />
+                <Optativas course={course} />
+            </div>
             <ContainerGrid> 
                 <Grid 
                     id={id} 
