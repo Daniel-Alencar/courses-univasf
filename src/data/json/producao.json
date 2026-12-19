@@ -547,10 +547,6 @@
                     {
                         "period": 5,
                         "id": 2
-                    },
-                    {
-                        "period": 5,
-                        "id": 1
                     }
                 ],
                 "prerequisite": [
