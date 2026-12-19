@@ -1,8 +1,11 @@
 import React, { useState } from "react";
-import { useStyles, ContainerGrid, ContainerBody } from "./styles";
+import { useStyles } from "./styles";
 import { useHistory } from "react-router";
 
-import Button from "@material-ui/core/Button";
+import Card from "@material-ui/core/Card";
+import CardActionArea from "@material-ui/core/CardActionArea";
+import Chip from "@material-ui/core/Chip";
+import Typography from "@material-ui/core/Typography";
 import Dialog from "@material-ui/core/Dialog";
 import DialogTitle from "@material-ui/core/DialogTitle";
 import List from "@material-ui/core/List";
@@ -92,6 +95,18 @@ const courses = [
   }
 ];
 
+const CAMPUS_LABELS = {
+  "juazeiro": "Campus Juazeiro",
+  "ciências agrárias": "Campus Ciências Agrárias"
+};
+
+// "10 semestres · 3.630 h" a partir dos dados do PPC
+function summary(ppcId) {
+  const data = courseData[ppcId];
+  const semesters = data.components.length;
+  return `${semesters} semestres · ${data.workTime.toLocaleString("pt-BR")} h`;
+}
+
 function Courses({ paletteType, setPaletteType }) {
   const classes = useStyles();
   const history = useHistory();
@@ -122,36 +137,68 @@ function Courses({ paletteType, setPaletteType }) {
         showCampusSelect={true}
       />
 
-      <ContainerBody>
-        {/* 
-        
-        <Typography
-          className={classes.title}
-          variant="h5"
-          color="textSecondary"
+      <main className={classes.body}>
+        <div className={classes.intro}>
+          <Typography variant="h5" component="h1" className={classes.title}>
+            Escolha o seu curso
+          </Typography>
+          <Typography variant="body2" color="textSecondary">
+            {CAMPUS_LABELS[campus]} · {filteredCourses.length}{" "}
+            {filteredCourses.length === 1 ? "curso" : "cursos"}. Marque as disciplinas
+            que você já cursou e acompanhe o seu progresso.
+          </Typography>
+        </div>
+
+        {filteredCourses.length === 0 ? (
+          <Typography variant="body1" color="textSecondary" className={classes.empty}>
+            Nenhum curso cadastrado para este campus ainda.
+          </Typography>
+        ) : (
+          <div className={classes.grid}>
+            {filteredCourses.map(course => (
+              <Card key={course.id} className={classes.card} elevation={1}>
+                <CardActionArea
+                  className={classes.cardAction}
+                  onClick={() => openCourse(course)}
+                >
+                  <span className={classes.icon}>{course.icon}</span>
+                  <Typography variant="subtitle1" component="h2" className={classes.name}>
+                    {course.name}
+                  </Typography>
+                  <Typography variant="body2" color="textSecondary" className={classes.meta}>
+                    {summary(course.ppcs[0])}
+                  </Typography>
+                  <div className={classes.chips}>
+                    {course.ppcs.map((ppcId, index) => (
+                      <Chip
+                        key={ppcId}
+                        size="small"
+                        variant="outlined"
+                        color={index === 0 ? "primary" : "default"}
+                        label={course.ppcs.length > 1 && index === 0
+                          ? `${courseData[ppcId].ppc} · atual`
+                          : courseData[ppcId].ppc}
+                      />
+                    ))}
+                  </div>
+                </CardActionArea>
+              </Card>
+            ))}
+          </div>
+        )}
+
+        <Dialog
+          open={Boolean(ppcCourse)}
+          onClose={() => setPpcCourse(null)}
+          maxWidth="xs"
+          fullWidth
         >
-          Selecione o curso
-        </Typography> 
-        
-        */}
-
-        <ContainerGrid>
-          {filteredCourses.map(course => (
-            <Button
-              key={course.id}
-              startIcon={course.icon}
-              className={classes.button}
-              color="primary"
-              variant="contained"
-              onClick={() => openCourse(course)}
-            >
-              {course.name}
-            </Button>
-          ))}
-        </ContainerGrid>
-
-        <Dialog open={Boolean(ppcCourse)} onClose={() => setPpcCourse(null)}>
-          <DialogTitle>{ppcCourse?.name}: escolha o PPC</DialogTitle>
+          <DialogTitle disableTypography>
+            <Typography variant="h6" component="h2">{ppcCourse?.name}</Typography>
+            <Typography variant="body2" color="textSecondary">
+              Escolha o PPC (projeto pedagógico) da sua matriz
+            </Typography>
+          </DialogTitle>
           <List>
             {ppcCourse?.ppcs.map((ppcId, index) => (
               <ListItem
@@ -160,14 +207,14 @@ function Courses({ paletteType, setPaletteType }) {
                 onClick={() => history.push(`/course/${ppcId}`)}
               >
                 <ListItemText
-                  primary={courseData[ppcId].ppc}
-                  secondary={index === 0 ? "Atual" : "Anterior"}
+                  primary={`${courseData[ppcId].ppc} · ${index === 0 ? "atual" : "anterior"}`}
+                  secondary={summary(ppcId)}
                 />
               </ListItem>
             ))}
           </List>
         </Dialog>
-      </ContainerBody>
+      </main>
 
       <Footer
         paletteType={paletteType}
